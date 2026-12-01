@@ -1,0 +1,35 @@
+{
+  "cmd": [
+    "candidates/probes/Probe.TerminalNinja/bin/Release/net11.0/Probe.TerminalNinja"
+  ],
+  "cols": 120,
+  "rows": 40,
+  "term": "xterm-256color",
+  "ssh_rtt_ms": 0.0,
+  "exit_code": 0,
+  "elapsed_sec": 2.0343,
+  "first_byte_sec": 0.1645,
+  "total_bytes": 2351,
+  "csi_sequences": 131,
+  "clear_screen_count": 1,
+  "truecolor_sequences": 54,
+  "entered_alt_screen": false,
+  "exited_alt_screen": false,
+  "restored_alt_screen": true,
+  "saw_cursor_hide": true,
+  "saw_cursor_show": false,
+  "restored_cursor_visible": false,
+  "saw_mouse_enable": true,
+  "saw_mouse_disable": false,
+  "active_mouse_modes_on_exit": [
+    "1003",
+    "1006"
+  ],
+  "bracketed_paste_on_exit": false,
+  "snapshots": {
+    "initial": "TerminalNinja 1.5.0 Probe | Tick: 3 | AAPL: 244.76 | Press 'q' to quit\nSymbol    \u2502Name                    \u2502Last      \u2502Chg%      \u2502Volume\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "before_resize": "TerminalNinja 1.5.0 Probe | Tick: 11 | AAPL: 244.80 | Press 'q' to quit\nSymbol    \u2502Name                    \u2502Last      \u2502Chg%      \u2502Volume\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "before_quit": "TerminalNinja 1.5.0 Probe | Tick: 15 | AAPL: 244.82 | Press 'q' to quit\nSymbol    \u2502Name                    \u2502Last      \u2502Chg%      \u2502Volume\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  "final_screen_preview": "TerminalNinja 1.5.0 Probe | Tick: 18 | AAPL: 244.88 | Press 'q' to quit\nSymbol    \u2502Name                    \u2502Last      \u2502Chg%      \u2502Volume\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\nInstrument\u2502InstrumentQuote { Symbol\u2502Instrument\u2502Instrument\u2502InstrumentQu\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+}

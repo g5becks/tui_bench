@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Benchmarks.Instrumentation</AssemblyName>
+    <RootNamespace>Benchmarks.Instrumentation</RootNamespace>
+  </PropertyGroup>
+</Project>

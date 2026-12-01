@@ -1,0 +1,12 @@
+.dotnet_home/
+.nuget_pkgs/
+.publish_tmp/
+**/bin/
+**/obj/
+TestResults/
+.vs/
+.idea/
+.DS_Store
+*.user
+*.suo
+*.log

@@ -1,0 +1,66 @@
+@namespace Probe.RazorConsole
+@using Benchmarks.Common.Models
+@using Benchmarks.Common.Simulation
+@using Microsoft.AspNetCore.Components
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.Extensions.Hosting
+@using global::RazorConsole.Components
+@implements IDisposable
+@inject IHostApplicationLifetime Lifetime
+
+<Rows>
+    <Markup Content="@($"RazorConsole Probe | Tick: {_tick} | AAPL: {_quotes[0].LastPrice:F2} | Press Ctrl+C or button to quit")" Foreground="@Spectre.Console.Color.Cyan1" />
+    <SpectreTable Expand="true">
+        <SpectreTHead>
+            <SpectreTR>
+                <SpectreTH>Symbol</SpectreTH>
+                <SpectreTH>Name</SpectreTH>
+                <SpectreTH>Last</SpectreTH>
+                <SpectreTH>Chg%</SpectreTH>
+                <SpectreTH>Volume</SpectreTH>
+            </SpectreTR>
+        </SpectreTHead>
+        <SpectreTBody>
+            @foreach (var q in _quotes)
+            {
+                <SpectreTR>
+                    <SpectreTD>@q.Symbol</SpectreTD>
+                    <SpectreTD>@q.Name</SpectreTD>
+                    <SpectreTD>@(q.LastPrice?.ToString("F2") ?? "N/A")</SpectreTD>
+                    <SpectreTD>@(q.ChangePercent?.ToString("+0.00;-0.00;0.00") ?? "-")</SpectreTD>
+                    <SpectreTD>@q.Volume.ToString("N0")</SpectreTD>
+                </SpectreTR>
+            }
+        </SpectreTBody>
+    </SpectreTable>
+    <TextButton Content="Quit (Enter)" OnClick="@(() => Lifetime.StopApplication())" />
+</Rows>
+
+@code {
+    private InstrumentQuote[] _quotes = DeterministicMarketGenerator.GenerateWatchlist(5).ToArray();
+    private int _tick;
+    private readonly CancellationTokenSource _cts = new();
+
+    protected override void OnInitialized()
+    {
+        _ = Task.Run(async () =>
+        {
+            try
+            {
+                while (!_cts.Token.IsCancellationRequested)
+                {
+                    await Task.Delay(100, _cts.Token);
+                    _tick++;
+                    _quotes[0] = _quotes[0] with
+                    {
+                        LastPrice = (_quotes[0].LastPrice ?? 238.60m) + ((_tick % 2 == 0) ? 0.05m : -0.04m)
+                    };
+                    await InvokeAsync(StateHasChanged);
+                }
+            }
+            catch (OperationCanceledException) { }
+        });
+    }
+
+    public void Dispose() => _cts.Cancel();
+}

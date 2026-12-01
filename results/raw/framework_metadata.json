@@ -1,0 +1,1208 @@
+{
+  "fetched_at": "2026-12-01T02:24:58.368241+00:00",
+  "candidates": {
+    "Terminal.Gui": {
+      "repo": "tui-cs/Terminal.Gui",
+      "github": {
+        "full_name": "tui-cs/Terminal.Gui",
+        "html_url": "https://github.com/tui-cs/Terminal.Gui",
+        "description": "Cross Platform Terminal UI toolkit for .NET",
+        "archived": false,
+        "created_at": "2017-12-11T03:23:45Z",
+        "pushed_at": "2026-11-30T17:46:54Z",
+        "stargazers_count": 11324,
+        "forks_count": 795,
+        "open_issues_count": 48,
+        "license": "MIT",
+        "default_branch": "develop",
+        "recent_releases": [
+          {
+            "tag": "v2.6.0",
+            "published_at": "2026-11-21T17:45:20Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v2.5.0",
+            "published_at": "2026-09-11T12:18:15Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v2.5.0-beta.1",
+            "published_at": "2026-09-03T20:48:33Z",
+            "prerelease": true
+          },
+          {
+            "tag": "v2.4.17",
+            "published_at": "2026-07-07T12:20:38Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v2.4.16",
+            "published_at": "2026-06-28T19:42:19Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "ed0a46a",
+            "date": "2026-11-30T17:46:54Z",
+            "msg": "Fixes #5827. Restore GitVersion 6 compatibility in CI (#5828)"
+          },
+          {
+            "sha": "0af85bb",
+            "date": "2026-11-30T17:44:54Z",
+            "msg": "Merge pull request #5829 from tui-cs/dependabot/nuget/Serilog-4.4.1"
+          },
+          {
+            "sha": "9389280",
+            "date": "2026-11-30T14:44:44Z",
+            "msg": "Bump Serilog from 4.4.0 to 4.4.1"
+          },
+          {
+            "sha": "6ad0430",
+            "date": "2026-11-29T22:34:34Z",
+            "msg": "Fix mouse positioning and selection for wide graphemes in TextField (#5826)"
+          },
+          {
+            "sha": "fceaff6",
+            "date": "2026-11-29T22:33:57Z",
+            "msg": "Enhance URL handling and testing in CharMap and UcdApiClient (#5824)"
+          }
+        ]
+      },
+      "nuget": {
+        "Terminal.Gui": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/terminal.gui/index.json"
+        }
+      }
+    },
+    "XenoAtom.Terminal.UI": {
+      "repo": "XenoAtom/XenoAtom.Terminal.UI",
+      "github": {
+        "full_name": "XenoAtom/XenoAtom.Terminal.UI",
+        "html_url": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+        "description": "XenoAtom.Terminal.UI is a modern, reactive retained-mode terminal UI framework for .NET",
+        "archived": false,
+        "created_at": "2026-01-07T17:59:01Z",
+        "pushed_at": "2026-11-19T20:45:00Z",
+        "stargazers_count": 317,
+        "forks_count": 11,
+        "open_issues_count": 6,
+        "license": "BSD-2-Clause",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "3.12.0",
+            "published_at": "2026-11-19T20:52:56Z",
+            "prerelease": false
+          },
+          {
+            "tag": "3.11.0",
+            "published_at": "2026-11-07T22:54:20Z",
+            "prerelease": false
+          },
+          {
+            "tag": "3.10.0",
+            "published_at": "2026-09-22T05:18:48Z",
+            "prerelease": false
+          },
+          {
+            "tag": "3.9.0",
+            "published_at": "2026-08-07T16:42:45Z",
+            "prerelease": false
+          },
+          {
+            "tag": "3.8.2",
+            "published_at": "2026-08-03T05:26:00Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "6552244",
+            "date": "2026-11-19T20:35:26Z",
+            "msg": "Upgrade SkiaSharp to 4.157.0 and bump dependencies"
+          },
+          {
+            "sha": "6332116",
+            "date": "2026-11-08T16:38:46Z",
+            "msg": "Add TerminalAppDriver, TerminalScreen and TimeProvider for app tests (#57)"
+          },
+          {
+            "sha": "903193e",
+            "date": "2026-11-07T22:40:04Z",
+            "msg": "Isolate terminal apps by thread and run (#56)"
+          },
+          {
+            "sha": "c523927",
+            "date": "2026-10-31T19:36:39Z",
+            "msg": "Run macOS and Linux tests before the release CI job"
+          },
+          {
+            "sha": "1ea9c02",
+            "date": "2026-10-31T17:36:25Z",
+            "msg": "Support multi-line DataGrid cell templates with row-based scrolling (#53)"
+          }
+        ]
+      },
+      "nuget": {
+        "XenoAtom.Terminal.UI": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/xenoatom.terminal.ui/index.json"
+        },
+        "XenoAtom.Terminal": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/xenoatom.terminal/index.json"
+        },
+        "XenoAtom.Terminal.UI.Extensions.CodeEditor.TextMateSharp": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/xenoatom.terminal.ui.extensions.codeeditor.textmatesharp/index.json"
+        },
+        "XenoAtom.Terminal.UI.Extensions.Screenshot": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/xenoatom.terminal.ui.extensions.screenshot/index.json"
+        }
+      }
+    },
+    "SharpConsoleUI": {
+      "repo": "nickprotop/ConsoleEx",
+      "github": {
+        "full_name": "nickprotop/ConsoleEx",
+        "html_url": "https://github.com/nickprotop/ConsoleEx",
+        "description": "SharpConsoleUI \u2014 A reactive terminal UI framework for .NET with a robust async model, per-window threads, a real compositor engine, 30+ controls, and NativeAOT support.",
+        "archived": false,
+        "created_at": "2025-02-11T15:36:40Z",
+        "pushed_at": "2026-11-17T15:40:45Z",
+        "stargazers_count": 310,
+        "forks_count": 17,
+        "open_issues_count": 1,
+        "license": "MIT",
+        "default_branch": "master",
+        "recent_releases": [
+          {
+            "tag": "v2.11.0",
+            "published_at": "2026-11-17T15:49:31Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v2.10.14",
+            "published_at": "2026-11-14T19:32:32Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v2.10.13",
+            "published_at": "2026-11-12T12:57:53Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v2.10.12",
+            "published_at": "2026-11-12T12:17:14Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v2.10.11",
+            "published_at": "2026-11-11T22:18:22Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "926f48f",
+            "date": "2026-11-17T15:40:43Z",
+            "msg": "Update template SharpConsoleUI dependency to 2.11.0"
+          },
+          {
+            "sha": "aea8707",
+            "date": "2026-11-17T15:39:15Z",
+            "msg": "Key a row's cached height to the row, not to where it is shown"
+          },
+          {
+            "sha": "78014d3",
+            "date": "2026-11-17T15:25:25Z",
+            "msg": "Align a cell in a tall row, and document wrapping"
+          },
+          {
+            "sha": "626af34",
+            "date": "2026-11-17T15:09:09Z",
+            "msg": "Carry the tree guides down a tall row"
+          },
+          {
+            "sha": "5927f99",
+            "date": "2026-11-17T15:04:53Z",
+            "msg": "Let a wrapping table report the height it actually needs"
+          }
+        ]
+      },
+      "nuget": {
+        "SharpConsoleUI": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/sharpconsoleui/index.json"
+        }
+      }
+    },
+    "Hex1b": {
+      "repo": "mitchdenny/hex1b",
+      "github": {
+        "full_name": "mitchdenny/hex1b",
+        "html_url": "https://github.com/mitchdenny/hex1b",
+        "description": "The .NET Terminal Application Stack",
+        "archived": false,
+        "created_at": "2025-12-06T08:59:39Z",
+        "pushed_at": "2026-11-27T12:23:32Z",
+        "stargazers_count": 186,
+        "forks_count": 16,
+        "open_issues_count": 150,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "v0.176.0",
+            "published_at": "2026-11-11T01:04:06Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.175.0",
+            "published_at": "2026-10-15T22:03:43Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.174.0",
+            "published_at": "2026-10-11T05:18:59Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.173.0",
+            "published_at": "2026-10-08T10:25:52Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.172.0",
+            "published_at": "2026-09-27T05:16:20Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "8314fbc",
+            "date": "2026-11-27T12:22:53Z",
+            "msg": "Fix flow completion output and cursor restoration (#786)"
+          },
+          {
+            "sha": "6bb5820",
+            "date": "2026-11-26T05:34:02Z",
+            "msg": "Keep logging abstractions on .NET 10 (#768)"
+          },
+          {
+            "sha": "e31c841",
+            "date": "2026-11-20T02:08:13Z",
+            "msg": "Bump Microsoft.Extensions.Http.Resilience from 10.11.0 to 11.0.0 (#763)"
+          },
+          {
+            "sha": "fcb50d5",
+            "date": "2026-11-20T01:50:11Z",
+            "msg": "Bump Microsoft.Extensions.Logging.Abstractions from 10.0.14 to 11.0.0 (#764)"
+          },
+          {
+            "sha": "9843464",
+            "date": "2026-11-20T01:31:30Z",
+            "msg": "Bump Aspire.AppHost.Sdk and 3 others (#767)"
+          }
+        ]
+      },
+      "nuget": {
+        "Hex1b": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/hex1b/index.json"
+        }
+      }
+    },
+    "Consolonia": {
+      "repo": "jinek/Consolonia",
+      "github": {
+        "full_name": "Consolonia/Consolonia",
+        "html_url": "https://github.com/Consolonia/Consolonia",
+        "description": "A cross-platform UI framework for .NET.",
+        "archived": false,
+        "created_at": "2021-11-04T12:52:44Z",
+        "pushed_at": "2026-11-24T19:21:10Z",
+        "stargazers_count": 852,
+        "forks_count": 46,
+        "open_issues_count": 59,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "v12.1.4.18",
+            "published_at": "2026-11-22T20:50:10Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v12.1.4.17",
+            "published_at": "2026-11-16T12:56:40Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v12.1.4.15",
+            "published_at": "2026-11-03T22:07:08Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v12.0.3.14",
+            "published_at": "2026-10-01T14:08:55Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v12.0.3.12",
+            "published_at": "2026-08-25T17:45:33Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "c5c8007",
+            "date": "2026-11-24T19:21:09Z",
+            "msg": "Use the nuget.org profile name in Authors (#741)"
+          },
+          {
+            "sha": "381604d",
+            "date": "2026-11-22T15:24:00Z",
+            "msg": "Set BUILD_VERSION to 18 in .env [skip ci]"
+          },
+          {
+            "sha": "e824a78",
+            "date": "2026-11-22T14:42:52Z",
+            "msg": "Kitty input fix (#738)"
+          },
+          {
+            "sha": "b07c063",
+            "date": "2026-11-22T02:20:35Z",
+            "msg": "Clear the UI thread sync context between test app lifecycles (#737)"
+          },
+          {
+            "sha": "9d838b2",
+            "date": "2026-11-17T13:29:38Z",
+            "msg": "Annotate log message templates (#722)"
+          }
+        ]
+      },
+      "nuget": {
+        "Consolonia": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/consolonia/index.json"
+        },
+        "Consolonia.Core": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/consolonia.core/index.json"
+        },
+        "Consolonia.Controls": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/consolonia.controls/index.json"
+        }
+      }
+    },
+    "Consolonia_org_check": {
+      "repo": "Consolonia/Consolonia",
+      "github": {
+        "full_name": "Consolonia/Consolonia",
+        "html_url": "https://github.com/Consolonia/Consolonia",
+        "description": "A cross-platform UI framework for .NET.",
+        "archived": false,
+        "created_at": "2021-11-04T12:52:44Z",
+        "pushed_at": "2026-11-24T19:21:10Z",
+        "stargazers_count": 852,
+        "forks_count": 46,
+        "open_issues_count": 59,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "v12.1.4.18",
+            "published_at": "2026-11-22T20:50:10Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v12.1.4.17",
+            "published_at": "2026-11-16T12:56:40Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v12.1.4.15",
+            "published_at": "2026-11-03T22:07:08Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v12.0.3.14",
+            "published_at": "2026-10-01T14:08:55Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v12.0.3.12",
+            "published_at": "2026-08-25T17:45:33Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "c5c8007",
+            "date": "2026-11-24T19:21:09Z",
+            "msg": "Use the nuget.org profile name in Authors (#741)"
+          },
+          {
+            "sha": "381604d",
+            "date": "2026-11-22T15:24:00Z",
+            "msg": "Set BUILD_VERSION to 18 in .env [skip ci]"
+          },
+          {
+            "sha": "e824a78",
+            "date": "2026-11-22T14:42:52Z",
+            "msg": "Kitty input fix (#738)"
+          },
+          {
+            "sha": "b07c063",
+            "date": "2026-11-22T02:20:35Z",
+            "msg": "Clear the UI thread sync context between test app lifecycles (#737)"
+          },
+          {
+            "sha": "9d838b2",
+            "date": "2026-11-17T13:29:38Z",
+            "msg": "Annotate log message templates (#722)"
+          }
+        ]
+      },
+      "nuget": {}
+    },
+    "RazorConsole": {
+      "repo": "RazorConsole/RazorConsole",
+      "github": {
+        "full_name": "RazorConsole/RazorConsole",
+        "html_url": "https://github.com/RazorConsole/RazorConsole",
+        "description": "Build agentic TUI applications with .NET Razor and Spectre.Console",
+        "archived": false,
+        "created_at": "2025-10-02T18:34:18Z",
+        "pushed_at": "2026-11-30T23:33:47Z",
+        "stargazers_count": 1742,
+        "forks_count": 55,
+        "open_issues_count": 41,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "nightly-20261129-212553-c16ec1d",
+            "published_at": "2026-11-29T22:10:23Z",
+            "prerelease": true
+          },
+          {
+            "tag": "nightly-20261129-195144-7463857",
+            "published_at": "2026-11-29T20:01:29Z",
+            "prerelease": true
+          },
+          {
+            "tag": "nightly-20261129-193110-7463857",
+            "published_at": "2026-11-29T19:41:54Z",
+            "prerelease": true
+          },
+          {
+            "tag": "nightly-20261129-185250-7463857",
+            "published_at": "2026-11-29T19:03:28Z",
+            "prerelease": true
+          },
+          {
+            "tag": "nightly-20261129-183043-7463857",
+            "published_at": "2026-11-29T18:41:05Z",
+            "prerelease": true
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "c16ec1d",
+            "date": "2026-11-29T21:14:15Z",
+            "msg": "fix: stop blocking thread pool threads on the renderer's dispatcher (#503)"
+          },
+          {
+            "sha": "7463857",
+            "date": "2026-11-28T18:30:19Z",
+            "msg": "test: check HeadlessTerminal waits on each captured frame instead of polling (#505)"
+          },
+          {
+            "sha": "1109e6e",
+            "date": "2026-11-27T22:39:47Z",
+            "msg": "ci: scan the NuGet, release and Cloudflare workflows with Plumber on each change (#502)"
+          },
+          {
+            "sha": "439ee7a",
+            "date": "2026-11-27T21:46:29Z",
+            "msg": "Add a Gallery sweep E2E test driven by the razorconsole CLI (#493)"
+          },
+          {
+            "sha": "bdd0a9e",
+            "date": "2026-11-27T18:38:22Z",
+            "msg": "Drive LiveDisplayCanvas writes from a single channel-fed frame loop (#492)"
+          }
+        ]
+      },
+      "nuget": {
+        "RazorConsole.Core": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/razorconsole.core/index.json"
+        }
+      }
+    },
+    "Jumbee.Console": {
+      "repo": "allisterb/Jumbee.Console",
+      "github": {
+        "full_name": "allisterb/Jumbee.Console",
+        "html_url": "https://github.com/allisterb/Jumbee.Console",
+        "description": "A .NET library for advanced TUIs that focuses on performance and usability.",
+        "archived": false,
+        "created_at": "2025-11-08T16:46:22Z",
+        "pushed_at": "2026-11-05T23:50:49Z",
+        "stargazers_count": 54,
+        "forks_count": 1,
+        "open_issues_count": 1,
+        "license": "MIT",
+        "default_branch": "master",
+        "recent_releases": [],
+        "recent_commits": [
+          {
+            "sha": "8f09b4c",
+            "date": "2026-11-05T23:50:41Z",
+            "msg": "Jumbee.Console.Mesh phasse 4."
+          },
+          {
+            "sha": "c92a04a",
+            "date": "2026-11-05T23:49:27Z",
+            "msg": "ModelSidebarPanel->MeshInspector."
+          },
+          {
+            "sha": "c723175",
+            "date": "2026-11-05T19:28:28Z",
+            "msg": "Jumbee.Console.Mesh phase 3."
+          },
+          {
+            "sha": "7f77136",
+            "date": "2026-11-05T19:28:08Z",
+            "msg": "SceneView -> MeshView."
+          },
+          {
+            "sha": "6519ad4",
+            "date": "2026-11-05T18:42:22Z",
+            "msg": "Jumbee.Console.Mesh phase 2 implementation."
+          }
+        ]
+      },
+      "nuget": {
+        "Jumbee.Console": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/jumbee.console/index.json"
+        },
+        "Jumbee.Console.Snapshot": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/jumbee.console.snapshot/index.json"
+        },
+        "Jumbee.Console.Documents": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/jumbee.console.documents/index.json"
+        }
+      }
+    },
+    "TUIKit": {
+      "repo": "jchristn/TUIKit",
+      "github": {
+        "full_name": "jchristn/TUIKit",
+        "html_url": "https://github.com/jchristn/TUIKit",
+        "description": "TUIKit is a library for helping simplify the process of making beautiful terminal user interfaces (TUIs) in C#",
+        "archived": false,
+        "created_at": "2026-07-28T21:40:38Z",
+        "pushed_at": "2026-11-18T19:02:01Z",
+        "stargazers_count": 4,
+        "forks_count": 1,
+        "open_issues_count": 2,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "v1.5.0",
+            "published_at": "2026-10-06T01:59:55Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.4.0",
+            "published_at": "2026-10-05T22:37:49Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "9a41f58",
+            "date": "2026-11-18T18:55:01Z",
+            "msg": "NuGet packaging fixes, version 1.13.1"
+          },
+          {
+            "sha": "36d47a9",
+            "date": "2026-11-11T21:24:44Z",
+            "msg": "Release v1.13.0 with heat map spacing and palettes"
+          },
+          {
+            "sha": "a243982",
+            "date": "2026-11-05T15:31:04Z",
+            "msg": "docs: refresh README with eight TUIKit example screenshots"
+          },
+          {
+            "sha": "a46b80d",
+            "date": "2026-10-22T04:18:19Z",
+            "msg": "Release v1.12.0 with confirmation prompts and activity timelines"
+          },
+          {
+            "sha": "7516c22",
+            "date": "2026-10-22T01:23:42Z",
+            "msg": "Release v1.11.2 with corrected example file link documentation"
+          }
+        ]
+      },
+      "nuget": {
+        "TUIKit": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/tuikit/index.json"
+        }
+      }
+    },
+    "Ratatui.cs": {
+      "repo": "holo-q/Ratatui.cs",
+      "github": {
+        "full_name": "holo-q/Ratatui.cs",
+        "html_url": "https://github.com/holo-q/Ratatui.cs",
+        "description": ".NET bindings for Ratatui (Rust TUI) with headless testing, events, batching",
+        "archived": false,
+        "created_at": "2025-09-09T02:05:49Z",
+        "pushed_at": "2026-06-04T01:59:25Z",
+        "stargazers_count": 17,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "license": null,
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "v0.3.3",
+            "published_at": "2025-09-18T03:55:03Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.3.2",
+            "published_at": "2025-09-15T16:56:18Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.3.1",
+            "published_at": "2025-09-15T02:31:02Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.3.0",
+            "published_at": "2025-09-15T02:10:27Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.2.1",
+            "published_at": "2025-09-12T17:02:30Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "77e5ea1",
+            "date": "2026-06-04T01:59:17Z",
+            "msg": "gen: regenerate against 380-fn FFI (full 0.30 symbol set)"
+          },
+          {
+            "sha": "4967d60",
+            "date": "2026-06-03T21:58:45Z",
+            "msg": "gen: regenerate against ratatui 0.30 (350 fns, +RatatuiMascot, -braille_blank)"
+          },
+          {
+            "sha": "0336e3a",
+            "date": "2026-06-03T13:31:53Z",
+            "msg": "gen: regenerate bindings against full 349-fn FFI (v0.2.6)"
+          },
+          {
+            "sha": "8113058",
+            "date": "2026-06-01T23:24:52Z",
+            "msg": "build: make repo rk-targetable via Ratatui.slnx; build through rk"
+          },
+          {
+            "sha": "54886da",
+            "date": "2026-06-01T20:20:09Z",
+            "msg": "feat: generate span + headless wrappers (still-unwrapped -> 0)"
+          }
+        ]
+      },
+      "nuget": {
+        "Ratatui.cs": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/ratatui.cs/index.json"
+        }
+      }
+    },
+    "Spectre.Tui": {
+      "repo": "spectreconsole/spectre.tui",
+      "github": {
+        "full_name": "spectreconsole/spectre.tui",
+        "html_url": "https://github.com/spectreconsole/spectre.tui",
+        "description": null,
+        "archived": false,
+        "created_at": "2025-10-31T21:30:27Z",
+        "pushed_at": "2026-05-12T12:58:51Z",
+        "stargazers_count": 56,
+        "forks_count": 6,
+        "open_issues_count": 7,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [],
+        "recent_commits": [
+          {
+            "sha": "7bf443a",
+            "date": "2026-05-07T00:59:13Z",
+            "msg": "Add help widget for key maps"
+          },
+          {
+            "sha": "5865c79",
+            "date": "2026-05-05T19:10:36Z",
+            "msg": "Fix layout bug and add tests"
+          },
+          {
+            "sha": "79e34da",
+            "date": "2026-05-04T01:08:33Z",
+            "msg": "Add sparkline widget"
+          },
+          {
+            "sha": "74269bd",
+            "date": "2026-05-03T23:19:27Z",
+            "msg": "Minor tweaks and cleanup of sandbox"
+          },
+          {
+            "sha": "53d931d",
+            "date": "2026-05-03T22:50:51Z",
+            "msg": "Add some examples in README"
+          }
+        ]
+      },
+      "nuget": {
+        "Spectre.Tui": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/spectre.tui/index.json"
+        },
+        "Spectre.Tui.App": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/spectre.tui.app/index.json"
+        }
+      }
+    },
+    "Spectre.Console": {
+      "repo": "spectreconsole/spectre.console",
+      "github": {
+        "full_name": "spectreconsole/spectre.console",
+        "html_url": "https://github.com/spectreconsole/spectre.console",
+        "description": "A .NET library that makes it easier to create beautiful console applications.",
+        "archived": false,
+        "created_at": "2020-07-21T09:59:20Z",
+        "pushed_at": "2026-11-22T22:37:03Z",
+        "stargazers_count": 11727,
+        "forks_count": 697,
+        "open_issues_count": 160,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "0.57.2",
+            "published_at": "2026-07-02T21:38:04Z",
+            "prerelease": true
+          },
+          {
+            "tag": "0.57.1",
+            "published_at": "2026-06-24T19:21:17Z",
+            "prerelease": true
+          },
+          {
+            "tag": "0.57.0",
+            "published_at": "2026-06-11T20:43:04Z",
+            "prerelease": true
+          },
+          {
+            "tag": "0.56.0",
+            "published_at": "2026-06-05T21:59:23Z",
+            "prerelease": true
+          },
+          {
+            "tag": "0.55.2",
+            "published_at": "2026-04-17T11:50:33Z",
+            "prerelease": true
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "04b5dac",
+            "date": "2026-11-22T22:36:17Z",
+            "msg": "Fix zero-width table columns and a NativeAOT crash on .NET 8/9 (#2260)"
+          },
+          {
+            "sha": "cf61d30",
+            "date": "2026-11-21T05:59:56Z",
+            "msg": "Fix hangs and exceptions when content gets a width of zero or less (#2258)"
+          },
+          {
+            "sha": "914142f",
+            "date": "2026-11-21T04:21:53Z",
+            "msg": "Add proportional column widths to tables and grids (#2237)"
+          },
+          {
+            "sha": "1462d26",
+            "date": "2026-11-21T03:15:53Z",
+            "msg": "Do not render bar when all items have zero value (#2256)"
+          },
+          {
+            "sha": "ae009db",
+            "date": "2026-11-21T03:01:03Z",
+            "msg": "Skip Console.ResetColor in the legacy backend when colors are disabled (#2255)"
+          }
+        ]
+      },
+      "nuget": {
+        "Spectre.Console": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/spectre.console/index.json"
+        }
+      }
+    },
+    "ConsoleFramework": {
+      "repo": "igor-kostromin/consoleframework",
+      "github": {
+        "full_name": "igor-kostromin/consoleframework",
+        "html_url": "https://github.com/igor-kostromin/consoleframework",
+        "description": "Cross-platform toolkit for easy development of TUI applications.",
+        "archived": false,
+        "created_at": "2014-02-11T12:14:48Z",
+        "pushed_at": "2020-11-19T22:25:56Z",
+        "stargazers_count": 563,
+        "forks_count": 64,
+        "open_issues_count": 13,
+        "license": "MIT",
+        "default_branch": "develop",
+        "recent_releases": [
+          {
+            "tag": "v0.2-release",
+            "published_at": "2016-03-01T18:50:05Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.1-release",
+            "published_at": "2016-03-01T18:44:49Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "b8349c7",
+            "date": "2020-05-27T11:27:50Z",
+            "msg": "Merge pull request #71 from MirekVales/develop"
+          },
+          {
+            "sha": "9624865",
+            "date": "2020-05-26T21:33:57Z",
+            "msg": "PasswordChar option for TextBox"
+          },
+          {
+            "sha": "0faa19c",
+            "date": "2020-05-24T15:01:12Z",
+            "msg": "Cosmetics"
+          },
+          {
+            "sha": "6925662",
+            "date": "2020-05-24T07:19:36Z",
+            "msg": "Include Xaml and Binding modules into ConsoleFramework directly"
+          },
+          {
+            "sha": "084abec",
+            "date": "2020-05-23T16:46:37Z",
+            "msg": "Added xmlns=\"\" support for better Rider xaml integration. Fixes #65"
+          }
+        ]
+      },
+      "nuget": {
+        "Elwood.ConsoleFramework": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/elwood.consoleframework/index.json"
+        }
+      }
+    },
+    "Terminal.Gui.Elmish": {
+      "repo": "Hardt-Coded/Terminal.Gui.Elmish",
+      "github": {
+        "full_name": "Hardt-Coded/Terminal.Gui.Elmish",
+        "html_url": "https://github.com/Hardt-Coded/Terminal.Gui.Elmish",
+        "description": "An elmish wrapper around Miguel de Icaza's 'Gui.cs' https://github.com/migueldeicaza/gui.cs including a fable like view DSL.",
+        "archived": false,
+        "created_at": "2019-04-27T21:21:09Z",
+        "pushed_at": "2024-09-21T13:05:22Z",
+        "stargazers_count": 234,
+        "forks_count": 15,
+        "open_issues_count": 12,
+        "license": "Unlicense",
+        "default_branch": "master",
+        "recent_releases": [],
+        "recent_commits": [
+          {
+            "sha": "42d391c",
+            "date": "2023-09-24T21:02:00Z",
+            "msg": "add .net6 as target"
+          },
+          {
+            "sha": "4ef4fe0",
+            "date": "2023-09-24T21:01:07Z",
+            "msg": "set target to netstandard2.1 and .net7"
+          },
+          {
+            "sha": "6a48c82",
+            "date": "2023-09-24T20:55:01Z",
+            "msg": "update release notes"
+          },
+          {
+            "sha": "ee3263c",
+            "date": "2023-09-24T20:53:23Z",
+            "msg": "set new version number"
+          },
+          {
+            "sha": "1f68faf",
+            "date": "2023-09-24T20:49:17Z",
+            "msg": "add menubar support"
+          }
+        ]
+      },
+      "nuget": {
+        "Terminal.Gui.Elmish": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/terminal.gui.elmish/index.json"
+        },
+        "OnurGumus.Terminal.Gui.Elmish": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/onurgumus.terminal.gui.elmish/index.json"
+        }
+      }
+    },
+    "FsSpectre": {
+      "repo": "galassie/fs-spectre",
+      "github": {
+        "full_name": "galassie/fs-spectre",
+        "html_url": "https://github.com/galassie/fs-spectre",
+        "description": "\ud83d\udc7b\ud83d\udcbb Spectre.Console with F# style.",
+        "archived": false,
+        "created_at": "2023-01-26T10:26:53Z",
+        "pushed_at": "2024-09-04T20:09:01Z",
+        "stargazers_count": 97,
+        "forks_count": 5,
+        "open_issues_count": 1,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "v0.5.2",
+            "published_at": "2024-09-04T20:10:16Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.5.1",
+            "published_at": "2024-08-18T15:34:29Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.5.0",
+            "published_at": "2024-05-08T16:02:10Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.4.5",
+            "published_at": "2023-02-17T23:33:57Z",
+            "prerelease": true
+          },
+          {
+            "tag": "v0.4.0",
+            "published_at": "2023-02-06T21:44:51Z",
+            "prerelease": true
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "32c8f3a",
+            "date": "2024-09-04T20:08:25Z",
+            "msg": "Bump patch version"
+          },
+          {
+            "sha": "88d9eae",
+            "date": "2024-09-04T11:31:39Z",
+            "msg": "Drop net8.0 target framework"
+          },
+          {
+            "sha": "dc3a7d1",
+            "date": "2024-09-03T16:34:31Z",
+            "msg": "Merge pull request #5 from MangelMaxime/feat/lower_fsharp_core"
+          },
+          {
+            "sha": "ef4a937",
+            "date": "2024-09-02T17:09:08Z",
+            "msg": "Merge pull request #4 from MangelMaxime/fix/showcase_dll_path"
+          },
+          {
+            "sha": "73b0ee2",
+            "date": "2024-08-25T09:19:06Z",
+            "msg": "feat: lower FSharp.Core requirements"
+          }
+        ]
+      },
+      "nuget": {
+        "FsSpectre": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/fsspectre/index.json"
+        }
+      }
+    },
+    "PrettyPrompt": {
+      "repo": "riezebosch/PrettyPrompt",
+      "github": {
+        "_error": "HTTP 404: Not Found",
+        "_url": "https://api.github.com/repos/riezebosch/PrettyPrompt"
+      },
+      "nuget": {
+        "PrettyPrompt": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/prettyprompt/index.json"
+        }
+      }
+    },
+    "Sixel_trackd": {
+      "repo": "trackd/Sixel",
+      "github": {
+        "full_name": "trackd/Sixel",
+        "html_url": "https://github.com/trackd/Sixel",
+        "description": "Powershell Module to Convert images to Sixel/InlineImage/Kitty",
+        "archived": false,
+        "created_at": "2024-10-09T18:33:04Z",
+        "pushed_at": "2026-11-24T13:51:50Z",
+        "stargazers_count": 61,
+        "forks_count": 8,
+        "open_issues_count": 0,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "v0.7.1",
+            "published_at": "2026-05-29T22:40:42Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.7.0",
+            "published_at": "2026-02-16T22:40:10Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.6.1",
+            "published_at": "2025-09-19T07:19:25Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.6.0",
+            "published_at": "2025-09-18T22:49:09Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.4.0",
+            "published_at": "2025-03-19T00:55:25Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": [
+          {
+            "sha": "f67058f",
+            "date": "2026-11-24T13:51:24Z",
+            "msg": "Merge pull request #75 from trackd/feat/good-image-protocol"
+          },
+          {
+            "sha": "b3ff1ba",
+            "date": "2026-11-24T13:33:58Z",
+            "msg": "Bring the zh-CN help up to date"
+          },
+          {
+            "sha": "dd3ef22",
+            "date": "2026-11-24T13:24:21Z",
+            "msg": "Show examples without Console.Write"
+          },
+          {
+            "sha": "533dc81",
+            "date": "2026-11-24T13:16:55Z",
+            "msg": "Merge pull request #80 from trackd/feat/kitty-contour"
+          },
+          {
+            "sha": "5cd7c99",
+            "date": "2026-11-24T13:16:51Z",
+            "msg": "Merge pull request #79 from trackd/fix/gif-playback"
+          }
+        ]
+      },
+      "nuget": {
+        "Sixel": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/sixel/index.json"
+        }
+      }
+    },
+    "SixPix.NET": {
+      "repo": "teramako/SixPix.NET",
+      "github": {
+        "full_name": "teramako/SixPix.NET",
+        "html_url": "https://github.com/teramako/SixPix.NET",
+        "description": "Convert image to Sixel or Sixel to image",
+        "archived": false,
+        "created_at": "2024-10-10T11:34:23Z",
+        "pushed_at": "2026-11-19T03:58:55Z",
+        "stargazers_count": 11,
+        "forks_count": 2,
+        "open_issues_count": 0,
+        "license": "MIT",
+        "default_branch": "main",
+        "recent_releases": [
+          {
+            "tag": "v0.3.2",
+            "published_at": "2025-05-17T07:34:00Z",
+            "prerelease": false
+          },
+          {
+            "tag": "v0.3.0",
+            "published_at": "2025-05-04T12:33:50Z",
+            "prerelease": false
+          }
+        ],
+        "recent_commits": {
+          "_error": "HTTP 403: rate limit exceeded",
+          "_url": "https://api.github.com/repos/teramako/SixPix.NET/commits?per_page=5"
+        }
+      },
+      "nuget": {
+        "SixPix": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/sixpix/index.json"
+        }
+      }
+    },
+    "ScottPlot": {
+      "repo": "ScottPlot/ScottPlot",
+      "github": {
+        "_error": "HTTP 403: rate limit exceeded",
+        "_url": "https://api.github.com/repos/ScottPlot/ScottPlot"
+      },
+      "nuget": {
+        "ScottPlot": {
+          "_error": "HTTP 404: The specified resource does not exist.",
+          "_url": "https://api.nuget.org/v3/registration5-semver2/scottplot/index.json"
+        }
+      }
+    }
+  }
+}

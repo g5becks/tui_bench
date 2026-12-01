@@ -1,0 +1,1507 @@
+{
+  "Terminal.Gui": {
+    "found": true,
+    "totalVersions": 1328,
+    "latestStable": "2.6.0",
+    "latestAny": "2.6.1-develop.24",
+    "latestNuspec": {
+      "version": "2.6.1-develop.24",
+      "authors": "Miguel de Icaza, Tig Kindel (@tig), @BDisp",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/tui-cs/Terminal.Gui",
+      "description": "Cross platform Terminal UI toolkit for .NET",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "ColorHelper 1.8.1",
+            "JetBrains.Annotations 2026.2.0",
+            "Markdig 1.4.2",
+            "Microsoft.Extensions.Configuration 11.0.0",
+            "Microsoft.Extensions.Configuration.Binder 11.0.0",
+            "Microsoft.Extensions.Configuration.Json 11.0.0",
+            "Microsoft.Extensions.Logging.Abstractions 11.0.0",
+            "Microsoft.Extensions.Options 11.0.0",
+            "System.IO.Abstractions 23.1.0",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "Wcwidth 5.0.2"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "2.6.0",
+      "authors": "Miguel de Icaza, Tig Kindel (@tig), @BDisp",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/tui-cs/Terminal.Gui",
+      "description": "Cross platform Terminal UI toolkit for .NET",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "ColorHelper 1.8.1",
+            "JetBrains.Annotations 2026.2.0",
+            "Markdig 1.4.2",
+            "Microsoft.Extensions.Configuration 11.0.0",
+            "Microsoft.Extensions.Configuration.Binder 11.0.0",
+            "Microsoft.Extensions.Configuration.Json 11.0.0",
+            "Microsoft.Extensions.Logging.Abstractions 11.0.0",
+            "Microsoft.Extensions.Options 11.0.0",
+            "System.IO.Abstractions 23.0.1",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "Wcwidth 5.0.2"
+          ]
+        }
+      ]
+    }
+  },
+  "XenoAtom.Terminal.UI": {
+    "found": true,
+    "totalVersions": 93,
+    "latestStable": "3.12.0",
+    "latestAny": "3.12.0",
+    "latestNuspec": {
+      "version": "3.12.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+      "description": "A modern, reactive retained-mode terminal UI framework for .NET",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Ansi 1.7.1",
+            "XenoAtom.Terminal 2.5.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "3.12.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+      "description": "A modern, reactive retained-mode terminal UI framework for .NET",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Ansi 1.7.1",
+            "XenoAtom.Terminal 2.5.0"
+          ]
+        }
+      ]
+    }
+  },
+  "XenoAtom.Terminal": {
+    "found": true,
+    "totalVersions": 24,
+    "latestStable": "2.5.0",
+    "latestAny": "2.5.0",
+    "latestNuspec": {
+      "version": "2.5.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal",
+      "description": "A modern, cross-platform replacement for System.Console: unified input events (keys/mouse/resize), rich ANSI/markup output (XenoAtom.Ansi), thread-safe atomic writes, CI-friendly colors, and an in-memory backend for deterministic tests.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Ansi 1.7.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "2.5.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal",
+      "description": "A modern, cross-platform replacement for System.Console: unified input events (keys/mouse/resize), rich ANSI/markup output (XenoAtom.Ansi), thread-safe atomic writes, CI-friendly colors, and an in-memory backend for deterministic tests.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Ansi 1.7.1"
+          ]
+        }
+      ]
+    }
+  },
+  "XenoAtom.Ansi": {
+    "found": true,
+    "totalVersions": 10,
+    "latestStable": "1.7.1",
+    "latestAny": "1.7.1",
+    "latestNuspec": {
+      "version": "1.7.1",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Ansi",
+      "description": "Fast, allocation-friendly .NET library to generate, parse, and manipulate ANSI/VT escape sequences (writer, markup, tokenizer, ANSI-aware text utilities).",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Wcwidth 4.0.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "1.7.1",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Ansi",
+      "description": "Fast, allocation-friendly .NET library to generate, parse, and manipulate ANSI/VT escape sequences (writer, markup, tokenizer, ANSI-aware text utilities).",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Wcwidth 4.0.1"
+          ]
+        }
+      ]
+    }
+  },
+  "XenoAtom.Terminal.UI.Extensions.CodeEditor.TextMateSharp": {
+    "found": true,
+    "totalVersions": 42,
+    "latestStable": "3.12.0",
+    "latestAny": "3.12.0",
+    "latestNuspec": {
+      "version": "3.12.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+      "description": "TextMateSharp-backed syntax highlighting for XenoAtom.Terminal.UI CodeEditor and Markdown fenced code blocks.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Terminal.UI.Extensions.Markdown 3.12.0",
+            "XenoAtom.Terminal.UI 3.12.0",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "XenoAtom.Terminal 2.5.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "3.12.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+      "description": "TextMateSharp-backed syntax highlighting for XenoAtom.Terminal.UI CodeEditor and Markdown fenced code blocks.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Terminal.UI.Extensions.Markdown 3.12.0",
+            "XenoAtom.Terminal.UI 3.12.0",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "XenoAtom.Terminal 2.5.0"
+          ]
+        }
+      ]
+    }
+  },
+  "XenoAtom.Terminal.UI.Extensions.Screenshot": {
+    "found": true,
+    "totalVersions": 51,
+    "latestStable": "3.12.0",
+    "latestAny": "3.12.0",
+    "latestNuspec": {
+      "version": "3.12.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+      "description": "Raster screenshot export for XenoAtom.Terminal.UI powered by SkiaSharp",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Terminal.UI 3.12.0",
+            "HarfBuzzSharp.NativeAssets.Linux 14.4.0.200",
+            "SkiaSharp 4.157.0",
+            "SkiaSharp.HarfBuzz 4.157.0",
+            "SkiaSharp.NativeAssets.Linux 4.157.0",
+            "SkiaSharp.NativeAssets.Win32 4.157.0",
+            "XenoAtom.Ansi 1.7.1",
+            "XenoAtom.Terminal 2.5.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "3.12.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+      "description": "Raster screenshot export for XenoAtom.Terminal.UI powered by SkiaSharp",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Terminal.UI 3.12.0",
+            "HarfBuzzSharp.NativeAssets.Linux 14.4.0.200",
+            "SkiaSharp 4.157.0",
+            "SkiaSharp.HarfBuzz 4.157.0",
+            "SkiaSharp.NativeAssets.Linux 4.157.0",
+            "SkiaSharp.NativeAssets.Win32 4.157.0",
+            "XenoAtom.Ansi 1.7.1",
+            "XenoAtom.Terminal 2.5.0"
+          ]
+        }
+      ]
+    }
+  },
+  "XenoAtom.Terminal.UI.Extensions.Markdown": {
+    "found": true,
+    "totalVersions": 84,
+    "latestStable": "3.12.0",
+    "latestAny": "3.12.0",
+    "latestNuspec": {
+      "version": "3.12.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+      "description": "Markdown rendering for XenoAtom.Terminal.UI (powered by Markdig)",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Terminal.UI 3.12.0",
+            "Markdig 1.6.0",
+            "XenoAtom.Terminal 2.5.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "3.12.0",
+      "authors": "Alexandre Mutel",
+      "license": "BSD-2-Clause",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/XenoAtom/XenoAtom.Terminal.UI",
+      "description": "Markdown rendering for XenoAtom.Terminal.UI (powered by Markdig)",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "XenoAtom.Terminal.UI 3.12.0",
+            "Markdig 1.6.0",
+            "XenoAtom.Terminal 2.5.0"
+          ]
+        }
+      ]
+    }
+  },
+  "SharpConsoleUI": {
+    "found": true,
+    "totalVersions": 178,
+    "latestStable": "2.11.0",
+    "latestAny": "2.11.0",
+    "latestNuspec": {
+      "version": "2.11.0",
+      "authors": "Nikolaos Protopapas",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://nickprotop.github.io/ConsoleEx/",
+      "description": "Multi-window TUI framework for .NET with true overlapping windows, 30+ controls, embedded terminal emulator, canvas drawing, native markup rendering, and async per-window threads. Double-buffered rendering with dirty-region tracking. Cross-platform (Windows, Linux, macOS).",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "AngleSharp 1.9.1",
+            "AngleSharp.Css 1.3.2",
+            "Markdig 1.6.0",
+            "Microsoft.Extensions.Logging.Abstractions 8.0.3",
+            "Spectre.Console 0.55.2",
+            "StbImageSharp 2.30.16",
+            "StbImageWriteSharp 1.16.7",
+            "StbTrueTypeSharp 1.26.13",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "Wcwidth.Sources 4.0.1"
+          ]
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "AngleSharp 1.9.1",
+            "AngleSharp.Css 1.3.2",
+            "Markdig 1.6.0",
+            "Microsoft.Extensions.Logging.Abstractions 8.0.3",
+            "Spectre.Console 0.55.2",
+            "StbImageSharp 2.30.16",
+            "StbImageWriteSharp 1.16.7",
+            "StbTrueTypeSharp 1.26.13",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "Wcwidth.Sources 4.0.1"
+          ]
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": [
+            "AngleSharp 1.9.1",
+            "AngleSharp.Css 1.3.2",
+            "Markdig 1.6.0",
+            "Microsoft.Extensions.Logging.Abstractions 8.0.3",
+            "Spectre.Console 0.55.2",
+            "StbImageSharp 2.30.16",
+            "StbImageWriteSharp 1.16.7",
+            "StbTrueTypeSharp 1.26.13",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "Wcwidth.Sources 4.0.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "2.11.0",
+      "authors": "Nikolaos Protopapas",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://nickprotop.github.io/ConsoleEx/",
+      "description": "Multi-window TUI framework for .NET with true overlapping windows, 30+ controls, embedded terminal emulator, canvas drawing, native markup rendering, and async per-window threads. Double-buffered rendering with dirty-region tracking. Cross-platform (Windows, Linux, macOS).",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "AngleSharp 1.9.1",
+            "AngleSharp.Css 1.3.2",
+            "Markdig 1.6.0",
+            "Microsoft.Extensions.Logging.Abstractions 8.0.3",
+            "Spectre.Console 0.55.2",
+            "StbImageSharp 2.30.16",
+            "StbImageWriteSharp 1.16.7",
+            "StbTrueTypeSharp 1.26.13",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "Wcwidth.Sources 4.0.1"
+          ]
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "AngleSharp 1.9.1",
+            "AngleSharp.Css 1.3.2",
+            "Markdig 1.6.0",
+            "Microsoft.Extensions.Logging.Abstractions 8.0.3",
+            "Spectre.Console 0.55.2",
+            "StbImageSharp 2.30.16",
+            "StbImageWriteSharp 1.16.7",
+            "StbTrueTypeSharp 1.26.13",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "Wcwidth.Sources 4.0.1"
+          ]
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": [
+            "AngleSharp 1.9.1",
+            "AngleSharp.Css 1.3.2",
+            "Markdig 1.6.0",
+            "Microsoft.Extensions.Logging.Abstractions 8.0.3",
+            "Spectre.Console 0.55.2",
+            "StbImageSharp 2.30.16",
+            "StbImageWriteSharp 1.16.7",
+            "StbTrueTypeSharp 1.26.13",
+            "TextMateSharp 2.0.5",
+            "TextMateSharp.Grammars 2.0.5",
+            "Wcwidth.Sources 4.0.1"
+          ]
+        }
+      ]
+    }
+  },
+  "Hex1b": {
+    "found": true,
+    "totalVersions": 244,
+    "latestStable": "0.176.0",
+    "latestAny": "0.177.0-beta.2143.1.8314fbc",
+    "latestNuspec": {
+      "version": "0.177.0-beta.2143.1.8314fbc",
+      "authors": "Mitch Denny",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/mitchdenny/hex1b",
+      "description": "Build user interfaces for terminal apps using an approachable code-first API.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Microsoft.Extensions.Logging.Abstractions 10.0.15",
+            "QRCoder 1.8.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.176.0",
+      "authors": "Mitch Denny",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/mitchdenny/hex1b",
+      "description": "Build user interfaces for terminal apps using an approachable code-first API.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "Microsoft.Extensions.Logging.Abstractions 10.0.14",
+            "QRCoder 1.8.1"
+          ]
+        }
+      ]
+    }
+  },
+  "Consolonia": {
+    "found": true,
+    "totalVersions": 232,
+    "latestStable": "12.1.4.18",
+    "latestAny": "12.1.4.18",
+    "latestNuspec": {
+      "version": "12.1.4.18",
+      "authors": "https://github.com/consolonia/consolonia/graphs/contributors",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": null,
+      "description": "This package is meta package for building Console applications using Consolonia.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "Consolonia.Controls 12.1.4.18",
+            "Consolonia.Core 12.1.4.18",
+            "Consolonia.PlatformSupport 12.1.4.18",
+            "Consolonia.Themes 12.1.4.18"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "12.1.4.18",
+      "authors": "https://github.com/consolonia/consolonia/graphs/contributors",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": null,
+      "description": "This package is meta package for building Console applications using Consolonia.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "Consolonia.Controls 12.1.4.18",
+            "Consolonia.Core 12.1.4.18",
+            "Consolonia.PlatformSupport 12.1.4.18",
+            "Consolonia.Themes 12.1.4.18"
+          ]
+        }
+      ]
+    }
+  },
+  "Consolonia.Core": {
+    "found": true,
+    "totalVersions": 278,
+    "latestStable": "12.1.4.18",
+    "latestAny": "12.1.4.18",
+    "latestNuspec": {
+      "version": "12.1.4.18",
+      "authors": "https://github.com/consolonia/consolonia/graphs/contributors",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": null,
+      "description": "This package is the core library for Consolonia.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "Consolonia.Controls 12.1.4.18",
+            "Avalonia 12.1.4",
+            "System.IO.Hashing 8.0.0",
+            "System.Text.Encoding.CodePages 8.0.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "12.1.4.18",
+      "authors": "https://github.com/consolonia/consolonia/graphs/contributors",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": null,
+      "description": "This package is the core library for Consolonia.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "Consolonia.Controls 12.1.4.18",
+            "Avalonia 12.1.4",
+            "System.IO.Hashing 8.0.0",
+            "System.Text.Encoding.CodePages 8.0.0"
+          ]
+        }
+      ]
+    }
+  },
+  "RazorConsole.Core": {
+    "found": true,
+    "totalVersions": 172,
+    "latestStable": "0.7.0",
+    "latestAny": "1.0.0-alpha.20261129-221008",
+    "latestNuspec": {
+      "version": "1.0.0-alpha.20261129-221008",
+      "authors": "RazorConsole",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://razorconsole.com/",
+      "description": "Build interactive console applications using .NET Razor",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "ColorCode.Core 2.0.15",
+            "Markdig 1.5.1",
+            "Microsoft.AspNetCore.Components 10.0.14",
+            "Microsoft.AspNetCore.Components.Web 10.0.14",
+            "Microsoft.Extensions.DependencyInjection 10.0.14",
+            "Microsoft.Extensions.Hosting 10.0.14",
+            "Microsoft.Extensions.Logging.Abstractions 10.0.14",
+            "Spectre.Console 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": "net11.0",
+          "dependencies": [
+            "ColorCode.Core 2.0.15",
+            "Markdig 1.5.1",
+            "Microsoft.AspNetCore.Components 10.0.14",
+            "Microsoft.AspNetCore.Components.Web 10.0.14",
+            "Microsoft.Extensions.DependencyInjection 10.0.14",
+            "Microsoft.Extensions.Hosting 10.0.14",
+            "Spectre.Console 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "ColorCode.Core 2.0.15",
+            "Markdig 1.5.1",
+            "Microsoft.AspNetCore.Components 8.0.0",
+            "Microsoft.AspNetCore.Components.Web 8.0.0",
+            "Microsoft.Extensions.DependencyInjection 8.0.0",
+            "Microsoft.Extensions.Hosting 8.0.0",
+            "Microsoft.Extensions.Logging.Abstractions 8.0.0",
+            "Spectre.Console 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": [
+            "ColorCode.Core 2.0.15",
+            "Markdig 1.5.1",
+            "Microsoft.AspNetCore.Components 9.0.22",
+            "Microsoft.AspNetCore.Components.Web 9.0.22",
+            "Microsoft.Extensions.DependencyInjection 9.0.22",
+            "Microsoft.Extensions.Hosting 9.0.22",
+            "Microsoft.Extensions.Logging.Abstractions 9.0.22",
+            "Spectre.Console 0.57.2"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.7.0",
+      "authors": "RazorConsole",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://razorconsole.com/",
+      "description": "Build interactive console applications using .NET Razor",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "ColorCode.Core 2.0.15",
+            "Markdig 1.5.1",
+            "Microsoft.AspNetCore.Components 10.0.14",
+            "Microsoft.AspNetCore.Components.Web 10.0.14",
+            "Microsoft.Extensions.DependencyInjection 10.0.14",
+            "Microsoft.Extensions.Hosting 10.0.14",
+            "Microsoft.Extensions.Logging.Abstractions 10.0.14",
+            "Spectre.Console 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": "net11.0",
+          "dependencies": [
+            "ColorCode.Core 2.0.15",
+            "Markdig 1.5.1",
+            "Microsoft.AspNetCore.Components 10.0.14",
+            "Microsoft.AspNetCore.Components.Web 10.0.14",
+            "Microsoft.Extensions.DependencyInjection 10.0.14",
+            "Microsoft.Extensions.Hosting 10.0.14",
+            "Spectre.Console 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "ColorCode.Core 2.0.15",
+            "Markdig 1.5.1",
+            "Microsoft.AspNetCore.Components 8.0.0",
+            "Microsoft.AspNetCore.Components.Web 8.0.0",
+            "Microsoft.Extensions.DependencyInjection 8.0.0",
+            "Microsoft.Extensions.Hosting 8.0.0",
+            "Microsoft.Extensions.Logging.Abstractions 8.0.0",
+            "Spectre.Console 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": [
+            "ColorCode.Core 2.0.15",
+            "Markdig 1.5.1",
+            "Microsoft.AspNetCore.Components 9.0.22",
+            "Microsoft.AspNetCore.Components.Web 9.0.22",
+            "Microsoft.Extensions.DependencyInjection 9.0.22",
+            "Microsoft.Extensions.Hosting 9.0.22",
+            "Microsoft.Extensions.Logging.Abstractions 9.0.22",
+            "Spectre.Console 0.57.2"
+          ]
+        }
+      ]
+    }
+  },
+  "Jumbee.Console": {
+    "found": true,
+    "totalVersions": 13,
+    "latestStable": "0.2.1",
+    "latestAny": "0.2.1",
+    "latestNuspec": {
+      "version": "0.2.1",
+      "authors": "Allister Beharry",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/allisterb/Jumbee.Console",
+      "description": "A .NET library for retained-mode terminal user interfaces (TUIs) that focuses on performance and ease-of-use.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "NTokenizers 6.1.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.2.1",
+      "authors": "Allister Beharry",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/allisterb/Jumbee.Console",
+      "description": "A .NET library for retained-mode terminal user interfaces (TUIs) that focuses on performance and ease-of-use.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "NTokenizers 6.1.1"
+          ]
+        }
+      ]
+    }
+  },
+  "Jumbee.Console.Snapshot": {
+    "found": true,
+    "totalVersions": 13,
+    "latestStable": "0.2.1.1",
+    "latestAny": "0.2.1.1",
+    "latestNuspec": {
+      "version": "0.2.1.1",
+      "authors": "Allister Beharry",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/allisterb/Jumbee.Console",
+      "description": "Headless snapshot testing for Jumbee.Console TUIs: render controls to text or PNG without a real terminal, for unit tests and visual verification.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Jumbee.Console 0.2.1",
+            "SixLabors.Fonts 2.1.3",
+            "SixLabors.ImageSharp.Drawing 2.1.6"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.2.1.1",
+      "authors": "Allister Beharry",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/allisterb/Jumbee.Console",
+      "description": "Headless snapshot testing for Jumbee.Console TUIs: render controls to text or PNG without a real terminal, for unit tests and visual verification.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Jumbee.Console 0.2.1",
+            "SixLabors.Fonts 2.1.3",
+            "SixLabors.ImageSharp.Drawing 2.1.6"
+          ]
+        }
+      ]
+    }
+  },
+  "Jumbee.Console.Documents": {
+    "found": true,
+    "totalVersions": 13,
+    "latestStable": "0.2.1",
+    "latestAny": "0.2.1",
+    "latestNuspec": {
+      "version": "0.2.1",
+      "authors": "Allister Beharry",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/allisterb/Jumbee.Console",
+      "description": "Document viewers and editors for Jumbee.Console: Markdown, AsciiDoc, and Mermaid diagram rendering and interactive editing controls for TUIs.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Jumbee.Console 0.2.1",
+            "AdocNet.Core 1.0.21",
+            "AdocNet.Parser 1.0.21",
+            "Mermaider 0.8.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.2.1",
+      "authors": "Allister Beharry",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/allisterb/Jumbee.Console",
+      "description": "Document viewers and editors for Jumbee.Console: Markdown, AsciiDoc, and Mermaid diagram rendering and interactive editing controls for TUIs.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Jumbee.Console 0.2.1",
+            "AdocNet.Core 1.0.21",
+            "AdocNet.Parser 1.0.21",
+            "Mermaider 0.8.0"
+          ]
+        }
+      ]
+    }
+  },
+  "TUIKit": {
+    "found": true,
+    "totalVersions": 44,
+    "latestStable": "1.13.1",
+    "latestAny": "1.13.1",
+    "latestNuspec": {
+      "version": "1.13.1",
+      "authors": "Joel Christner",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/jchristn/TUIKit",
+      "description": "A concurrency-first terminal UI framework for .NET. Compose multi-pane console apps with a developer-defined region layout, thread-safe pane writes, streaming Markdown and inline markup, correct Unicode width and grapheme handling, double-buffered diff rendering, enhanced keyboard input, SGR mouse a",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": []
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": []
+        },
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "Microsoft.Bcl.AsyncInterfaces 10.0.12",
+            "System.Diagnostics.DiagnosticSource 10.0.12",
+            "System.Memory 4.6.3",
+            "System.Threading.Channels 10.0.12"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "1.13.1",
+      "authors": "Joel Christner",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/jchristn/TUIKit",
+      "description": "A concurrency-first terminal UI framework for .NET. Compose multi-pane console apps with a developer-defined region layout, thread-safe pane writes, streaming Markdown and inline markup, correct Unicode width and grapheme handling, double-buffered diff rendering, enhanced keyboard input, SGR mouse a",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": []
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": []
+        },
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "Microsoft.Bcl.AsyncInterfaces 10.0.12",
+            "System.Diagnostics.DiagnosticSource 10.0.12",
+            "System.Memory 4.6.3",
+            "System.Threading.Channels 10.0.12"
+          ]
+        }
+      ]
+    }
+  },
+  "Ratatui.cs": {
+    "found": true,
+    "totalVersions": 10,
+    "latestStable": "0.3.3",
+    "latestAny": "0.3.3",
+    "latestNuspec": {
+      "version": "0.3.3",
+      "authors": "holo-q",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/holo-q/Ratatui.cs",
+      "description": "High-performance .NET/C# Terminal UI (TUI) library powered by Rust Ratatui via FFI. Cross-platform (Windows, Linux, macOS) with rich widgets, layout, keyboard/mouse events, batched frame rendering, and headless snapshot testing. Ships prebuilt native binaries per RID and a friendly, idiomatic C# API",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net6.0",
+          "dependencies": []
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": []
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": []
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.3.3",
+      "authors": "holo-q",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/holo-q/Ratatui.cs",
+      "description": "High-performance .NET/C# Terminal UI (TUI) library powered by Rust Ratatui via FFI. Cross-platform (Windows, Linux, macOS) with rich widgets, layout, keyboard/mouse events, batched frame rendering, and headless snapshot testing. Ships prebuilt native binaries per RID and a friendly, idiomatic C# API",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net6.0",
+          "dependencies": []
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": []
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": []
+        }
+      ]
+    }
+  },
+  "Spectre.Tui": {
+    "found": true,
+    "totalVersions": 72,
+    "latestStable": "0.14.0",
+    "latestAny": "0.14.0",
+    "latestNuspec": {
+      "version": "0.14.0",
+      "authors": "Patrik Svensson and contributors",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/spectreconsole/spectre.tui",
+      "description": "A library that makes it easier to create beautiful TUI applications.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.55.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.14.0",
+      "authors": "Patrik Svensson and contributors",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/spectreconsole/spectre.tui",
+      "description": "A library that makes it easier to create beautiful TUI applications.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.55.1"
+          ]
+        }
+      ]
+    }
+  },
+  "Spectre.Tui.App": {
+    "found": true,
+    "totalVersions": 13,
+    "latestStable": "0.14.0",
+    "latestAny": "0.14.0",
+    "latestNuspec": {
+      "version": "0.14.0",
+      "authors": "Patrik Svensson and contributors",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/spectreconsole/spectre.tui",
+      "description": "A library that makes it easier to create beautiful TUI applications.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Spectre.Tui 0.14.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.14.0",
+      "authors": "Patrik Svensson and contributors",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/spectreconsole/spectre.tui",
+      "description": "A library that makes it easier to create beautiful TUI applications.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Spectre.Tui 0.14.0"
+          ]
+        }
+      ]
+    }
+  },
+  "Spectre.Console": {
+    "found": true,
+    "totalVersions": 778,
+    "latestStable": "0.57.2",
+    "latestAny": "0.57.3-alpha.0.58",
+    "latestNuspec": {
+      "version": "0.57.3-alpha.0.58",
+      "authors": "Patrik Svensson, Phil Scott, Nils Andresen, C\u00e9dric Luthi",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/spectreconsole/spectre.console",
+      "description": "A library that makes it easier to create beautiful console applications.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.57.3-alpha.0.58"
+          ]
+        },
+        {
+          "targetFramework": "net11.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.57.3-alpha.0.58"
+          ]
+        },
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.57.3-alpha.0.58",
+            "Microsoft.Bcl.TimeProvider 11.0.0",
+            "System.Memory 4.6.3"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.57.2",
+      "authors": "Patrik Svensson, Phil Scott, Nils Andresen, C\u00e9dric Luthi",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/spectreconsole/spectre.console",
+      "description": "A library that makes it easier to create beautiful console applications.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.57.2"
+          ]
+        },
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "Spectre.Console.Ansi 0.57.2",
+            "Microsoft.Bcl.TimeProvider 10.0.8",
+            "System.Memory 4.6.3"
+          ]
+        }
+      ]
+    }
+  },
+  "Elwood.ConsoleFramework": {
+    "found": true,
+    "totalVersions": 1,
+    "latestStable": "0.0.3",
+    "latestAny": "0.0.3",
+    "latestNuspec": {
+      "version": "0.0.3",
+      "authors": "ConsoleFramework",
+      "license": null,
+      "licenseType": null,
+      "projectUrl": "https://github.com/elw00d/consoleframework",
+      "description": "Package Description",
+      "dependencyGroups": [
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "Elwood.Binding 0.0.3",
+            "Elwood.Xaml 0.0.3",
+            "System.Threading.Thread 4.3.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.0.3",
+      "authors": "ConsoleFramework",
+      "license": null,
+      "licenseType": null,
+      "projectUrl": "https://github.com/elw00d/consoleframework",
+      "description": "Package Description",
+      "dependencyGroups": [
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "Elwood.Binding 0.0.3",
+            "Elwood.Xaml 0.0.3",
+            "System.Threading.Thread 4.3.0"
+          ]
+        }
+      ]
+    }
+  },
+  "Terminal.Gui.Elmish": {
+    "found": true,
+    "totalVersions": 14,
+    "latestStable": "2.2.1140",
+    "latestAny": "3.0.0-v2-develop.2329-v1",
+    "latestNuspec": {
+      "version": "3.0.0-v2-develop.2329-v1",
+      "authors": "Daniel Hardt",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/Hardt-Coded/Terminal.Gui.Elmish",
+      "description": "An elmish wrapper around Miguel de Icaza's 'Gui.cs' https://github.com/migueldeicaza/gui.cs including F# Feliz-like like view DSL.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "ColorHelper [1.8.1, 2.0.0)",
+            "FSharp.Core 8.0.301",
+            "System.IO.Abstractions [21.0.22, 22.0.0)",
+            "System.Text.Json [8.0.4, 9.0.0)",
+            "Terminal.Gui 2.0.0-v2-develop.2329",
+            "Wcwidth [2.0.0, 3.0.0)"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "2.2.1140",
+      "authors": "Daniel Hardt",
+      "license": null,
+      "licenseType": null,
+      "projectUrl": "https://github.com/DieselMeister/Terminal.Gui.Elmish",
+      "description": "An elmish wrapper around Miguel de Icaza's 'Gui.cs' https://github.com/migueldeicaza/gui.cs including F# Feliz-like like view DSL.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net6.0",
+          "dependencies": [
+            "FSharp.Core 7.0.400",
+            "Terminal.Gui 1.14.0"
+          ]
+        },
+        {
+          "targetFramework": "net7.0",
+          "dependencies": [
+            "FSharp.Core 7.0.400",
+            "Terminal.Gui 1.14.0"
+          ]
+        },
+        {
+          "targetFramework": ".NETStandard2.1",
+          "dependencies": [
+            "FSharp.Core 7.0.400",
+            "Terminal.Gui 1.14.0"
+          ]
+        }
+      ]
+    }
+  },
+  "OnurGumus.Terminal.Gui.Elmish": {
+    "found": true,
+    "totalVersions": 6,
+    "latestStable": null,
+    "latestAny": "2.0.0-ci.6",
+    "latestNuspec": {
+      "version": "2.0.0-ci.6",
+      "authors": "Daniel Hardt,Terminal.Gui.Elmish contributors",
+      "license": "Unlicense",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/OnurGumus/Terminal.Gui.Elmish.V2",
+      "description": "An Elmish (MVU) wrapper around Terminal.Gui v2 with a Feliz-like view DSL for F#. A v2 port of Daniel Hardt's Terminal.Gui.Elmish.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "ColorHelper 1.8.1",
+            "FSharp.Core 8.0.100",
+            "JetBrains.Annotations 2026.2.0",
+            "Markdig 1.3.1",
+            "Microsoft.Extensions.Logging.Abstractions 10.0.7",
+            "System.IO.Abstractions 22.1.1",
+            "TextMateSharp 2.0.4",
+            "TextMateSharp.Grammars 2.0.4",
+            "Wcwidth 4.0.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "2.0.0-ci.6",
+      "authors": "Daniel Hardt,Terminal.Gui.Elmish contributors",
+      "license": "Unlicense",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/OnurGumus/Terminal.Gui.Elmish.V2",
+      "description": "An Elmish (MVU) wrapper around Terminal.Gui v2 with a Feliz-like view DSL for F#. A v2 port of Daniel Hardt's Terminal.Gui.Elmish.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "ColorHelper 1.8.1",
+            "FSharp.Core 8.0.100",
+            "JetBrains.Annotations 2026.2.0",
+            "Markdig 1.3.1",
+            "Microsoft.Extensions.Logging.Abstractions 10.0.7",
+            "System.IO.Abstractions 22.1.1",
+            "TextMateSharp 2.0.4",
+            "TextMateSharp.Grammars 2.0.4",
+            "Wcwidth 4.0.1"
+          ]
+        }
+      ]
+    }
+  },
+  "FsSpectre": {
+    "found": true,
+    "totalVersions": 20,
+    "latestStable": "0.5.2",
+    "latestAny": "0.5.2",
+    "latestNuspec": {
+      "version": "0.5.2",
+      "authors": "Enrico Galassi",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/galassie/fs-spectre",
+      "description": "Spectre.Console with with F# style.",
+      "dependencyGroups": [
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "FSharp.Core 5.0.2",
+            "Spectre.Console 0.49.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.5.2",
+      "authors": "Enrico Galassi",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/galassie/fs-spectre",
+      "description": "Spectre.Console with with F# style.",
+      "dependencyGroups": [
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "FSharp.Core 5.0.2",
+            "Spectre.Console 0.49.1"
+          ]
+        }
+      ]
+    }
+  },
+  "PrettyPrompt": {
+    "found": true,
+    "totalVersions": 62,
+    "latestStable": "7.0.0",
+    "latestAny": "7.0.0",
+    "latestNuspec": {
+      "version": "7.0.0",
+      "authors": "Will Fuqua",
+      "license": "MPL-2.0",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/waf/PrettyPrompt",
+      "description": "A command line prompt (i.e. a Console.ReadLine replacement) that provides syntax highlighting, autocomplete menus, history, and multi-line input.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net11.0",
+          "dependencies": [
+            "TextCopy 6.2.1"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "7.0.0",
+      "authors": "Will Fuqua",
+      "license": "MPL-2.0",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/waf/PrettyPrompt",
+      "description": "A command line prompt (i.e. a Console.ReadLine replacement) that provides syntax highlighting, autocomplete menus, history, and multi-line input.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net11.0",
+          "dependencies": [
+            "TextCopy 6.2.1"
+          ]
+        }
+      ]
+    }
+  },
+  "SixPix": {
+    "found": true,
+    "totalVersions": 4,
+    "latestStable": "0.4.0",
+    "latestAny": "0.4.0",
+    "latestNuspec": {
+      "version": "0.4.0",
+      "authors": "teramako",
+      "license": "LICENSE",
+      "licenseType": "file",
+      "projectUrl": null,
+      "description": "Encode Image to Sixel string and Decode Sixel string to Image",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "SixLabors.ImageSharp 4.1.3"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "0.4.0",
+      "authors": "teramako",
+      "license": "LICENSE",
+      "licenseType": "file",
+      "projectUrl": null,
+      "description": "Encode Image to Sixel string and Decode Sixel string to Image",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "SixLabors.ImageSharp 4.1.3"
+          ]
+        }
+      ]
+    }
+  },
+  "ScottPlot": {
+    "found": true,
+    "totalVersions": 197,
+    "latestStable": "5.1.59",
+    "latestAny": "5.1.59",
+    "latestNuspec": {
+      "version": "5.1.59",
+      "authors": "Scott Harden",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://scottplot.net/",
+      "description": "ScottPlot is a free and open-source plotting library for .NET. This package can be used to create static plots, and user controls for displaying plots interactively are available as separate NuGet packages.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0"
+          ]
+        },
+        {
+          "targetFramework": ".NETFramework4.6.2",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0",
+            "System.ValueTuple 4.6.1"
+          ]
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0"
+          ]
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0"
+          ]
+        },
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "5.1.59",
+      "authors": "Scott Harden",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://scottplot.net/",
+      "description": "ScottPlot is a free and open-source plotting library for .NET. This package can be used to create static plots, and user controls for displaying plots interactively are available as separate NuGet packages.",
+      "dependencyGroups": [
+        {
+          "targetFramework": "net10.0",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0"
+          ]
+        },
+        {
+          "targetFramework": ".NETFramework4.6.2",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0",
+            "System.ValueTuple 4.6.1"
+          ]
+        },
+        {
+          "targetFramework": "net8.0",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0"
+          ]
+        },
+        {
+          "targetFramework": "net9.0",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0"
+          ]
+        },
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "HarfBuzzSharp.NativeAssets.Linux 8.3.1.1",
+            "SkiaSharp 3.119.0",
+            "SkiaSharp.HarfBuzz 3.119.0",
+            "SkiaSharp.NativeAssets.Linux.NoDependencies 3.119.0"
+          ]
+        }
+      ]
+    }
+  },
+  "Terminal.Gui.Chart": {
+    "found": false
+  },
+  "TextMateSharp": {
+    "found": true,
+    "totalVersions": 71,
+    "latestStable": "2.0.5",
+    "latestAny": "3.0.0-preview.1",
+    "latestNuspec": {
+      "version": "3.0.0-preview.1",
+      "authors": "Daniel Pe\u00f1alba",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/danipen/TextMateSharp",
+      "description": "An interpreter for grammar files as defined by TextMate. TextMate grammars use the oniguruma dialect (https://github.com/kkos/oniguruma). Supports loading grammar files only from JSON format. Cross - grammar injections are currently not supported.\n\nTextMateSharp is a port of microsoft/vscode-textmat",
+      "dependencyGroups": [
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "GregsEx 0.5.7"
+          ]
+        }
+      ]
+    },
+    "stableNuspec": {
+      "version": "2.0.5",
+      "authors": "Daniel Pe\u00f1alba",
+      "license": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/danipen/TextMateSharp",
+      "description": "An interpreter for grammar files as defined by TextMate. TextMate grammars use the oniguruma dialect (https://github.com/kkos/oniguruma). Supports loading grammar files only from JSON format. Cross - grammar injections are currently not supported.\n\nTextMateSharp is a port of microsoft/vscode-textmat",
+      "dependencyGroups": [
+        {
+          "targetFramework": ".NETStandard2.0",
+          "dependencies": [
+            "Onigwrap 1.0.11"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Ratatui.cs" Version="0.3.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../src/Benchmarks.Common/Benchmarks.Common.csproj" />
+  </ItemGroup>
+</Project>

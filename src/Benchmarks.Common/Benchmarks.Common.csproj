@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Benchmarks.Common</AssemblyName>
+    <RootNamespace>Benchmarks.Common</RootNamespace>
+  </PropertyGroup>
+</Project>

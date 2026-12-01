@@ -1,0 +1,7 @@
+{
+  "Preset": "ChartFocus",
+  "ShowBottomPanel": true,
+  "TopRatio": 0.65,
+  "VisibleCandles": 60,
+  "SelectedSymbol": "AAPL"
+}

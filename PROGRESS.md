@@ -1,0 +1,11 @@
+# Progress Log (`tui_bench`)
+
+- [x] Workspace initialized (`global.json`, `Directory.Build.props`, `nuget.config`, isolated `.nuget_pkgs` & `.dotnet_home`)
+- [x] Environment & host toolchain documented ([docs/environment.md](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/docs/environment.md))
+- [x] Phase A ecosystem research & 15 framework compilation/PTY probes completed ([framework-inventory.md](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/docs/research/framework-inventory.md), [SCREENING_REPORT.md](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/reports/SCREENING_REPORT.md))
+- [x] Shared domain, simulation, RSI/SMA indicators, chart viewport, instrumentation, and PTY harness built (`src/Benchmarks.*`, `scripts/pty_harness.py`)
+- [x] All 6 Phase B trading dashboards implemented, built (0 errors/warnings), tested (`Common.Tests` 4/4, `CandidateTests` 4/4), and PTY-verified (6/6 × 11 checks)
+- [x] Phase B comparative benchmark matrix executed across Scenarios S1–S6, S8–S10 ([phase_b_summary.json](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/results/processed/phase_b_summary.json))
+- [x] Top 3 finalists (`XenoAtom.Terminal.UI`, `Hex1b`, `TUIKit`) advanced to Phase C with multi-panel Candlestick+Volume+RSI14 charts, F# script editors (`100`–`10k` lines), and configurable persistent workspaces
+- [x] Phase C deep evaluation completed: chart/editor scaling, TUIKit `IdleFps` tuning, SSH RTT (`0–300 ms`), `TERM` compatibility, `SIGINT`/`SIGTERM` signal recovery, cross-RID/NativeAOT packaging, and 60s soak tests ([phase_c_eval.json](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/results/processed/phase_c_eval.json), [phase_c_packaging.json](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/results/processed/phase_c_packaging.json), [phase_c_soak.json](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/results/processed/phase_c_soak.json))
+- [x] Phase D reports finalized ([COMPARATIVE_REPORT.md](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/reports/COMPARATIVE_REPORT.md), [FINAL_RECOMMENDATION.md](file:///Users/takinprofit/.gemini/antigravity/scratch/tui_bench/reports/FINAL_RECOMMENDATION.md))

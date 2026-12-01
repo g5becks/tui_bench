@@ -1,0 +1,23 @@
+TerminalNinja 1.5.0 Probe | Tick: 15 | AAPL: 244.82 | Press 'q' to quit
+Symbol    │Name                    │Last      │Chg%      │Volume
+──────────┼────────────────────────┼──────────┼──────────┼────────────
+Instrument│InstrumentQuote { Symbol│Instrument│Instrument│InstrumentQu
+Instrument│InstrumentQuote { Symbol│Instrument│Instrument│InstrumentQu
+Instrument│InstrumentQuote { Symbol│Instrument│Instrument│InstrumentQu
+Instrument│InstrumentQuote { Symbol│Instrument│Instrument│InstrumentQu
+Instrument│InstrumentQuote { Symbol│Instrument│Instrument│InstrumentQu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

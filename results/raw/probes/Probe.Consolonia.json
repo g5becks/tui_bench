@@ -1,0 +1,32 @@
+{
+  "cmd": [
+    "candidates/probes/Probe.Consolonia/bin/Release/net11.0/Probe.Consolonia"
+  ],
+  "cols": 120,
+  "rows": 40,
+  "term": "xterm-256color",
+  "ssh_rtt_ms": 0.0,
+  "exit_code": 0,
+  "elapsed_sec": 2.0397,
+  "first_byte_sec": 0.1782,
+  "total_bytes": 8668,
+  "csi_sequences": 162,
+  "clear_screen_count": 2,
+  "truecolor_sequences": 54,
+  "entered_alt_screen": true,
+  "exited_alt_screen": true,
+  "restored_alt_screen": true,
+  "saw_cursor_hide": true,
+  "saw_cursor_show": true,
+  "restored_cursor_visible": true,
+  "saw_mouse_enable": true,
+  "saw_mouse_disable": true,
+  "active_mouse_modes_on_exit": [],
+  "bracketed_paste_on_exit": false,
+  "snapshots": {
+    "initial": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc66Gi=31,s=1,v=1,a=q,t=d,f=24;AAAA\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "before_resize": "Consolonia 12.1.4.18 Probe | Tick: 5 | AAPL: 244.77 | Press 'q' to quit\n\n\n                                        77       59\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "before_quit": "Consolonia 12.1.4.18 Probe | Tick: 10 | AAPL: 244.84 | Press 'q' to quit\n\n\n                                        84       62\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  "final_screen_preview": "Consolonia 12.1.4.18 Probe | Tick: 12 | AAPL: 244.85 | Press 'q' to quit\n\n\n                                        85       62\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+}

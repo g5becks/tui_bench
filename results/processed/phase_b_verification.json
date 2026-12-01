@@ -1,0 +1,122 @@
+[
+  {
+    "framework": "Terminal.Gui",
+    "passed": true,
+    "checks": {
+      "renders_watchlist_and_chart": true,
+      "live_ticks_mutate_screen": true,
+      "sort_responsive": true,
+      "connection_toggle_visible": true,
+      "modal_opens": true,
+      "resize_80x24_survived": true,
+      "clean_exit_code_0": true,
+      "restored_alt_screen": true,
+      "restored_cursor_visible": true,
+      "no_leaked_mouse_modes": true,
+      "no_leaked_bracketed_paste": true
+    },
+    "elapsed_sec": 4.7131,
+    "first_byte_sec": 0.0974,
+    "total_bytes": 344225
+  },
+  {
+    "framework": "XenoAtom.Terminal.UI",
+    "passed": true,
+    "checks": {
+      "renders_watchlist_and_chart": true,
+      "live_ticks_mutate_screen": true,
+      "sort_responsive": true,
+      "connection_toggle_visible": true,
+      "modal_opens": true,
+      "resize_80x24_survived": true,
+      "clean_exit_code_0": true,
+      "restored_alt_screen": true,
+      "restored_cursor_visible": true,
+      "no_leaked_mouse_modes": true,
+      "no_leaked_bracketed_paste": true
+    },
+    "elapsed_sec": 4.6617,
+    "first_byte_sec": 0.09,
+    "total_bytes": 73410
+  },
+  {
+    "framework": "SharpConsoleUI",
+    "passed": true,
+    "checks": {
+      "renders_watchlist_and_chart": true,
+      "live_ticks_mutate_screen": true,
+      "sort_responsive": true,
+      "connection_toggle_visible": true,
+      "modal_opens": true,
+      "resize_80x24_survived": true,
+      "clean_exit_code_0": true,
+      "restored_alt_screen": true,
+      "restored_cursor_visible": true,
+      "no_leaked_mouse_modes": true,
+      "no_leaked_bracketed_paste": true
+    },
+    "elapsed_sec": 5.2738,
+    "first_byte_sec": 0.0787,
+    "total_bytes": 62848
+  },
+  {
+    "framework": "Hex1b",
+    "passed": true,
+    "checks": {
+      "renders_watchlist_and_chart": true,
+      "live_ticks_mutate_screen": true,
+      "sort_responsive": true,
+      "connection_toggle_visible": true,
+      "modal_opens": true,
+      "resize_80x24_survived": true,
+      "clean_exit_code_0": true,
+      "restored_alt_screen": true,
+      "restored_cursor_visible": true,
+      "no_leaked_mouse_modes": true,
+      "no_leaked_bracketed_paste": true
+    },
+    "elapsed_sec": 4.6932,
+    "first_byte_sec": 0.0515,
+    "total_bytes": 30060
+  },
+  {
+    "framework": "Jumbee.Console",
+    "passed": true,
+    "checks": {
+      "renders_watchlist_and_chart": true,
+      "live_ticks_mutate_screen": true,
+      "sort_responsive": true,
+      "connection_toggle_visible": true,
+      "modal_opens": true,
+      "resize_80x24_survived": true,
+      "clean_exit_code_0": true,
+      "restored_alt_screen": true,
+      "restored_cursor_visible": true,
+      "no_leaked_mouse_modes": true,
+      "no_leaked_bracketed_paste": true
+    },
+    "elapsed_sec": 4.6757,
+    "first_byte_sec": 0.0946,
+    "total_bytes": 56531
+  },
+  {
+    "framework": "TUIKit",
+    "passed": true,
+    "checks": {
+      "renders_watchlist_and_chart": true,
+      "live_ticks_mutate_screen": true,
+      "sort_responsive": true,
+      "connection_toggle_visible": true,
+      "modal_opens": true,
+      "resize_80x24_survived": true,
+      "clean_exit_code_0": true,
+      "restored_alt_screen": true,
+      "restored_cursor_visible": true,
+      "no_leaked_mouse_modes": true,
+      "no_leaked_bracketed_paste": true
+    },
+    "elapsed_sec": 4.6611,
+    "first_byte_sec": 0.061,
+    "total_bytes": 38228
+  }
+]

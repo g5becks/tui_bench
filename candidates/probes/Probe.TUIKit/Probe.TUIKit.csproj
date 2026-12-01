@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="TUIKit" Version="1.13.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../src/Benchmarks.Common/Benchmarks.Common.csproj" />
+  </ItemGroup>
+</Project>

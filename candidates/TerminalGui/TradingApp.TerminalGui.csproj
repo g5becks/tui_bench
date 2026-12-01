@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>TradingApp.TerminalGui</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Terminal.Gui" Version="2.6.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Benchmarks.Common/Benchmarks.Common.csproj" />
+    <ProjectReference Include="../../src/Benchmarks.Instrumentation/Benchmarks.Instrumentation.csproj" />
+    <ProjectReference Include="../../src/Benchmarks.Workloads/Benchmarks.Workloads.csproj" />
+  </ItemGroup>
+</Project>
