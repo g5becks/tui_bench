@@ -1,6 +1,7 @@
 using Benchmarks.Common.MathUtils;
 using Benchmarks.Common.Models;
 using Benchmarks.Common.Simulation;
+using Benchmarks.Instrumentation;
 using Xunit;
 
 namespace Common.Tests;
@@ -69,5 +70,94 @@ public class SimulationTests
         Assert.Equal(100, s100.Length);
         Assert.Equal(1000, s1000.Length);
         Assert.Equal(10_000, s10000.Length);
+    }
+
+    [Fact]
+    public void CandleSeriesManager_MatchesFullSma20AndRsi14AcrossUpdatesAndAppends()
+    {
+        var initial = DeterministicMarketGenerator.GenerateCandles("AAPL", 120, 238.60m, 2);
+        var manager = new CandleSeriesManager(initial);
+
+        Assert.Equal(initial.Length, manager.Count);
+        Assert.Equal(TechnicalIndicators.CalculateSma(manager.Candles, 20), manager.Sma20);
+        Assert.Equal(TechnicalIndicators.CalculateRsi(manager.Candles, 14), manager.Rsi14);
+
+        var rng = new Random(99);
+        for (int step = 0; step < 60; step++)
+        {
+            var last = manager.Candles[^1];
+            bool isNew = step % 5 == 4;
+            decimal nextClose = Math.Round(last.Close * (1m + (decimal)((rng.NextDouble() - 0.5) * 0.02)), 2);
+            OhlcvCandle tick = isNew
+                ? new OhlcvCandle(last.TimestampUtc.AddHours(1), last.Close, Math.Max(last.Close, nextClose), Math.Min(last.Close, nextClose), nextClose, 1000m, step == 24)
+                : last with
+                {
+                    High = Math.Max(last.High, nextClose),
+                    Low = Math.Min(last.Low, nextClose),
+                    Close = nextClose,
+                    Volume = last.Volume + 250m
+                };
+
+            manager.ApplyTick(tick, isNew);
+
+            var expectedSma = TechnicalIndicators.CalculateSma(manager.Candles, 20);
+            var expectedRsi = TechnicalIndicators.CalculateRsi(manager.Candles, 14);
+            Assert.Equal(expectedSma, manager.Sma20);
+            Assert.Equal(expectedRsi, manager.Rsi14);
+        }
+    }
+
+    [Fact]
+    public async Task DualChannelSubscription_PreservesAllControlEventsUnderQuoteSaturation()
+    {
+        await using var svc = new SimulatedTradingService(watchlistSize: 50, historySize: 20, candleCount: 100);
+        svc.SimulatedOrderLatencyMs = 0;
+        var sub = svc.SubscribeDual(quoteCapacity: 4);
+
+        // Produce 200 ticks with rapid order submissions interspersed while no consumer drains quotes yet
+        for (int i = 0; i < 120; i++)
+        {
+            svc.StepDeterministicTick(5);
+            if (i % 10 == 0)
+            {
+                await svc.SubmitOrderAsync(new OrderRequest($"CID-{i}", "AAPL", OrderSide.Buy, OrderType.Market, 1m, null, null, null, "Breakout"));
+            }
+        }
+
+        Assert.True(sub.QuoteBatchesDropped > 0, "Bounded quote channel should drop stale batches under backpressure");
+
+        int controlRead = 0;
+        int orderEvents = 0;
+        while (sub.ControlReader.TryRead(out var ev))
+        {
+            controlRead++;
+            if (ev is OrdersUpdatedEvent)
+                orderEvents++;
+        }
+
+        Assert.Equal(sub.ControlEventsPublished, controlRead);
+        Assert.Equal(12, orderEvents);
+        svc.Unsubscribe(sub);
+    }
+
+    [Fact]
+    public void LatencyRecorder_ReservoirAndWelfordStatsRemainAccurate()
+    {
+        var rec = new LatencyRecorder(maxSamples: 512);
+        double sum = 0;
+        for (int i = 1; i <= 25_000; i++)
+        {
+            double v = (i % 100) * 0.25;
+            rec.RecordMs(v);
+            sum += v;
+        }
+
+        var s = rec.Summarize();
+        Assert.Equal(25_000, s.Count);
+        Assert.Equal(0.0, s.MinMs, 3);
+        Assert.Equal(24.75, s.MaxMs, 3);
+        Assert.InRange(Math.Abs(s.MeanMs - (sum / 25_000)), 0, 0.01);
+        Assert.InRange(s.P50Ms, 9.0, 15.5);
+        Assert.InRange(s.P95Ms, 21.0, 24.75);
     }
 }

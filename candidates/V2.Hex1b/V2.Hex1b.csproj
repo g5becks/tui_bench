@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>V2.Hex1b</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Hex1b" Version="0.176.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Benchmarks.Workloads/Benchmarks.Workloads.csproj" />
+    <ProjectReference Include="../../src/Benchmarks.Instrumentation/Benchmarks.Instrumentation.csproj" />
+  </ItemGroup>
+</Project>

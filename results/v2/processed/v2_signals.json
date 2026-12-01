@@ -1,0 +1,281 @@
+[
+  {
+    "framework": "V2.XenoAtom",
+    "mode": "quit_key",
+    "exit_code": 0,
+    "elapsed_sec": 1.8733,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b[?'",
+      "'1049'",
+      "'h'",
+      "'\\x1b[?25l'",
+      "'\\x1b[?1006h\\x1b[?1000h\\x1b[?1002'"
+    ],
+    "teardown_sample_repr": [
+      "'\\x1b[?1000l\\x1b[?1002l\\x1b[?1003'",
+      "'l\\x1b[?1006l'",
+      "'\\x1b[?25h'",
+      "'\\x1b[?1049l'"
+    ]
+  },
+  {
+    "framework": "V2.XenoAtom",
+    "mode": "sigint",
+    "exit_code": 0,
+    "elapsed_sec": 1.878,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b[?'",
+      "'1049'",
+      "'h'",
+      "'\\x1b[?25l'",
+      "'\\x1b[?u\\x1b[c'"
+    ],
+    "teardown_sample_repr": [
+      "'\\x1b[?1000l\\x1b[?'",
+      "'1002l\\x1b[?1003l\\x1b[?1006l'",
+      "'\\x1b[?25h'",
+      "'\\x1b[?1049l'"
+    ]
+  },
+  {
+    "framework": "V2.XenoAtom",
+    "mode": "sigterm",
+    "exit_code": 0,
+    "elapsed_sec": 1.8677,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b[?'",
+      "'1049'",
+      "'h'",
+      "'\\x1b[?25l'",
+      "'\\x1b[?u\\x1b[c'"
+    ],
+    "teardown_sample_repr": [
+      "'\\x1b[?1000l\\x1b[?1002l\\x1b[?1003l\\x1b[?1006l'",
+      "'\\x1b[?25h'",
+      "'\\x1b[?1049'",
+      "'l'"
+    ]
+  },
+  {
+    "framework": "V2.XenoAtom",
+    "mode": "stdin_eof",
+    "exit_code": 0,
+    "elapsed_sec": 4.205,
+    "entered_alt_screen": false,
+    "exited_alt_screen": false,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false
+  },
+  {
+    "framework": "V2.Hex1b",
+    "mode": "quit_key",
+    "exit_code": 0,
+    "elapsed_sec": 1.9134,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b_Gi=2147483647,s=1,v=1,a=q,t=d,f=24;AAAA\\x1b\\\\\\x1b]11;?\\x1b\\\\\\x1b[c\\x1b[16t\\x1b[14t\\x1b[18t\\x1b]1337;Repo'",
+      "'\\x1b[?1049h\\x1b[?25l\\x1b[?2004h'",
+      "'\\x1b[?2026h'",
+      "'\\x1b[0m\\x1b[2J'",
+      "'\\x1b[H\\x1b[0m Trading Studio (V2 Hex1b 0.176) | Eq: $130,935.36 | BP: $84,250.00 | P&L'"
+    ],
+    "teardown_sample_repr": [
+      "'\\x1b[?2026h'",
+      "'\\x1b[?2026l'",
+      "'\\x1b[?2004l\\x1b[0m\\x1b[?25h\\x1b[?1049l'",
+      "'\\x1b[?1006l\\x1b[?1003l\\x1b[?1002l\\x1b[?1000l\\x1b[?2004l\\x1b[0m\\x1b[?25h\\x1b[?1049l'"
+    ]
+  },
+  {
+    "framework": "V2.Hex1b",
+    "mode": "sigint",
+    "exit_code": 0,
+    "elapsed_sec": 1.8866,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b_Gi=2147483647,s=1,v=1,a=q,t=d,f=24;AAAA\\x1b\\\\\\x1b]11;?\\x1b\\\\\\x1b[c\\x1b[16t\\x1b[14t\\x1b[18t\\x1b]1337;Repo'",
+      "'\\x1b[?1049h\\x1b[?25l\\x1b[?2004h'",
+      "'\\x1b[?2026h'",
+      "'\\x1b[0m\\x1b[2J'",
+      "'\\x1b[H\\x1b[0m Trading Studio (V2 Hex1b 0.176) | Eq: $130,935.36 | BP: $84,250.00 | P&L'"
+    ],
+    "teardown_sample_repr": [
+      "'\\x1b[?2026h'",
+      "'\\x1b[?2026l'",
+      "'\\x1b[?2004l\\x1b[0m\\x1b[?25h\\x1b[?1049l'",
+      "'\\x1b[?1006l\\x1b[?1003l\\x1b[?1002l\\x1b[?1000l\\x1b[?2004l\\x1b[0m\\x1b[?25h\\x1b[?1049l'"
+    ]
+  },
+  {
+    "framework": "V2.Hex1b",
+    "mode": "sigterm",
+    "exit_code": 0,
+    "elapsed_sec": 1.9024,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b_Gi=2147483647,s=1,v=1,a=q,t=d,f=24;AAAA\\x1b\\\\\\x1b]11;?\\x1b\\\\\\x1b[c\\x1b[16t\\x1b[14t\\x1b[18t\\x1b]1337;Repo'",
+      "'\\x1b[?1049h\\x1b[?25l\\x1b[?2004h'",
+      "'\\x1b[?2026h'",
+      "'\\x1b[0m\\x1b[2J'",
+      "'\\x1b[H\\x1b[0m Trading Studio (V2 Hex1b 0.176) | Eq: $130,935.36 | BP: $84,250.00 | P&L'"
+    ],
+    "teardown_sample_repr": [
+      "'\\x1b[?2026h'",
+      "'\\x1b[?2026l'",
+      "'\\x1b[?2004l\\x1b[0m\\x1b[?25h\\x1b[?1049l'",
+      "'\\x1b[?1006l\\x1b[?1003l\\x1b[?1002l\\x1b[?1000l\\x1b[?2004l\\x1b[0m\\x1b[?25h\\x1b[?1049l'"
+    ]
+  },
+  {
+    "framework": "V2.Hex1b",
+    "mode": "stdin_eof",
+    "exit_code": -6,
+    "elapsed_sec": 2.163,
+    "entered_alt_screen": false,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false
+  },
+  {
+    "framework": "V2.TUIKit",
+    "mode": "quit_key",
+    "exit_code": 0,
+    "elapsed_sec": 1.8489,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b[?1049h\\x1b[?25l\\x1b[?1000h\\x1b[?1002h\\x1b[?1003h\\x1b[?1006h\\x1b[?1004h\\x1b[?2004h'",
+      "'\\x1b[?2026h\\x1b[1;1H\\x1b[0mTrading Studio (V2 TUIKit 1.13.1) | Eq: $130,935.36 | BP: $84,'",
+      "'0m      \\x1b[0;1;38;5;11m\u2503\\x1b[0m                          \\x1b[0;38;2;22;163;74m\u2502\\x1b[0m \\x1b['",
+      "'0m\u2502\\x1b[0;38;2;245;158;11m\u2500\\x1b[0m        \\x1b[0;38;2;22;163;74m\u2502\\x1b[0m \\x1b[0;38;2;34;197;94m'",
+      "'58;11m\u2500\\x1b[0;38;2;74;222;128m\u2508\\x1b[0m \\x1b[0;38;2;74;222;128m\u2508\\x1b[0m \\x1b[0;38;2;74;222;128m\u2508'"
+    ],
+    "teardown_sample_repr": [
+      "'8;5;6mw\\x1b[0m Preset   \\x1b[0;1;38;5;6mq\\x1b[0m Quit   Sort:Symbol | Default\\x1b[0m\\x1b[?2026l'",
+      "'0;38;2;22;163;74m\u2502\\x1b[0;38;2;245;158;11m\u2500\u00b7\u2500\\x1b[0m           \\x1b[0;38;5;8m\u2502\\x1b[0m\\x1b[?2026l'",
+      "'      238.92          244.78          +732.50           \\x1b[0;38;5;8m\u2502\\x1b[0m\\x1b[?2026l'",
+      "'\\x1b[?2004l\\x1b[?1004l\\x1b[?1006l\\x1b[?1003l\\x1b[?1002l\\x1b[?1000l\\x1b[?2026l\\x1b[?25h\\x1b[?1049l'"
+    ]
+  },
+  {
+    "framework": "V2.TUIKit",
+    "mode": "sigint",
+    "exit_code": 0,
+    "elapsed_sec": 1.8282,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b[?1049h\\x1b[?25l\\x1b[?1000h\\x1b[?1002h\\x1b[?1003h\\x1b[?1006h\\x1b[?1004h\\x1b[?2004h'",
+      "'\\x1b[?2026h\\x1b[1;1H\\x1b[0mTrading Studio (V2 TUIKit 1.13.1) | Eq: $130,935.36 | BP: $84,'",
+      "'0m      \\x1b[0;1;38;5;11m\u2503\\x1b[0m                          \\x1b[0;38;2;22;163;74m\u2502\\x1b[0m \\x1b['",
+      "'0m\u2502\\x1b[0;38;2;245;158;11m\u2500\\x1b[0m        \\x1b[0;38;2;22;163;74m\u2502\\x1b[0m \\x1b[0;38;2;34;197;94m'",
+      "'58;11m\u2500\\x1b[0;38;2;74;222;128m\u2508\\x1b[0m \\x1b[0;38;2;74;222;128m\u2508\\x1b[0m \\x1b[0;38;2;74;222;128m\u2508'"
+    ],
+    "teardown_sample_repr": [
+      "'8;5;6mw\\x1b[0m Preset   \\x1b[0;1;38;5;6mq\\x1b[0m Quit   Sort:Symbol | Default\\x1b[0m\\x1b[?2026l'",
+      "'0;38;2;22;163;74m\u2502\\x1b[0;38;2;245;158;11m\u2500\u00b7\u2500\\x1b[0m           \\x1b[0;38;5;8m\u2502\\x1b[0m\\x1b[?2026l'",
+      "'      238.92          244.78          +732.50           \\x1b[0;38;5;8m\u2502\\x1b[0m\\x1b[?2026l'",
+      "'\\x1b[?2004l\\x1b[?1004l\\x1b[?1006l\\x1b[?1003l\\x1b[?1002l\\x1b[?1000l\\x1b[?2026l\\x1b[?25h\\x1b[?1049l'"
+    ]
+  },
+  {
+    "framework": "V2.TUIKit",
+    "mode": "sigterm",
+    "exit_code": 0,
+    "elapsed_sec": 1.8138,
+    "entered_alt_screen": true,
+    "exited_alt_screen": true,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false,
+    "ready_rendered_aapl": true,
+    "startup_sample_repr": [
+      "'\\x1b[?1h\\x1b='",
+      "'\\x1b[?1049h\\x1b[?25l\\x1b[?1000h\\x1b[?1002h\\x1b[?1003h\\x1b[?1006h\\x1b[?1004h\\x1b[?2004h'",
+      "'\\x1b[?2026h\\x1b[1;1H\\x1b[0mTrading Studio (V2 TUIKit 1.13.1) | Eq: $130,935.36 | BP: $84,'",
+      "'0m      \\x1b[0;1;38;5;11m\u2503\\x1b[0m                          \\x1b[0;38;2;22;163;74m\u2502\\x1b[0m \\x1b['",
+      "'0m\u2502\\x1b[0;38;2;245;158;11m\u2500\\x1b[0m        \\x1b[0;38;2;22;163;74m\u2502\\x1b[0m \\x1b[0;38;2;34;197;94m'",
+      "'58;11m\u2500\\x1b[0;38;2;74;222;128m\u2508\\x1b[0m \\x1b[0;38;2;74;222;128m\u2508\\x1b[0m \\x1b[0;38;2;74;222;128m\u2508'"
+    ],
+    "teardown_sample_repr": [
+      "'8;5;6mw\\x1b[0m Preset   \\x1b[0;1;38;5;6mq\\x1b[0m Quit   Sort:Symbol | Default\\x1b[0m\\x1b[?2026l'",
+      "'0;38;2;22;163;74m\u2502\\x1b[0;38;2;245;158;11m\u2500\u00b7\u2500\\x1b[0m           \\x1b[0;38;5;8m\u2502\\x1b[0m\\x1b[?2026l'",
+      "'      238.92          244.78          +732.50           \\x1b[0;38;5;8m\u2502\\x1b[0m\\x1b[?2026l'",
+      "'\\x1b[?2004l\\x1b[?1004l\\x1b[?1006l\\x1b[?1003l\\x1b[?1002l\\x1b[?1000l\\x1b[?2026l\\x1b[?25h\\x1b[?1049l'"
+    ]
+  },
+  {
+    "framework": "V2.TUIKit",
+    "mode": "stdin_eof",
+    "exit_code": 0,
+    "elapsed_sec": 4.098,
+    "entered_alt_screen": false,
+    "exited_alt_screen": false,
+    "restored_alt_screen": true,
+    "restored_cursor_visible": true,
+    "active_mouse_modes_on_exit": [],
+    "bracketed_paste_on_exit": false
+  }
+]

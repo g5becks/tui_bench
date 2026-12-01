@@ -1,6 +1,9 @@
+using Benchmarks.Common.MathUtils;
 using Benchmarks.Common.Models;
 using Benchmarks.Common.Simulation;
 using Benchmarks.Common.State;
+using Benchmarks.Instrumentation;
+using Benchmarks.Workloads;
 using Hex1b;
 using Hex1b.Widgets;
 using TUIKit;
@@ -9,6 +12,9 @@ using TUIKit.Input;
 using TUIKit.Layout;
 using TUIKit.Terminal;
 using TUIKit.Widgets;
+using V2.Hex1b;
+using V2.TUIKit;
+using V2.XenoAtom;
 using XenoAtom.Terminal;
 using XenoAtom.Terminal.Backends;
 using XenoAtom.Terminal.UI;
@@ -164,5 +170,207 @@ public class HeadlessUiTests
         // Background backend still operates cleanly without UI subscriber
         service.SetConnectionStatus(ConnectionStatus.Reconnecting, "Test blip");
         Assert.Equal(ConnectionStatus.Reconnecting, service.GetSnapshot().Account.Connection);
+    }
+
+    [Fact]
+    public async Task V2_XenoAtom_SingleQuoteUpdateRendersCellWithoutDocumentRebuild()
+    {
+        var opts = new BenchmarkRunOptions(BenchmarkScenarioKind.TypicalSwing, 50, 20, 120, 0, 5, null, false);
+        var tracker = new BenchmarkSessionTracker();
+        await using var service = new SimulatedTradingService(50, 20, 120);
+        var backend = new InMemoryTerminalBackend(new TerminalSize(120, 36), new XenoAtom.Terminal.TerminalCapabilities
+        {
+            AnsiEnabled = true,
+            IsOutputRedirected = false,
+            IsInputRedirected = false,
+            ColorLevel = TerminalColorLevel.TrueColor
+        });
+        using var terminal = new TerminalInstance(backend);
+        using var session = new XenoAtomTradingSession(opts, service, tracker, new TerminalAppOptions(), terminal);
+        using var driver = new TerminalAppDriver(session.App);
+
+        driver.Start();
+        driver.Tick();
+        string screenBefore = driver.Screen.GetText();
+        Assert.Contains("AAPL", screenBefore);
+        int docVersionBefore = session.WatchlistDoc.Version;
+
+        var origQuote = service.GetSnapshot().Watchlist.First(q => q.Symbol == "AAPL");
+        var updatedQuote = origQuote with { LastPrice = 987.65m };
+        session.App.Post(() => session.ApplyQuotesOnUiThread(new Dictionary<string, InstrumentQuote>(StringComparer.Ordinal)
+        {
+            ["AAPL"] = updatedQuote
+        }));
+        driver.Tick();
+
+        string screenAfter = driver.Screen.GetText();
+        Assert.Contains("987.65", screenAfter);
+        Assert.Contains("NVDA", screenAfter);
+        Assert.Equal(docVersionBefore, session.WatchlistDoc.Version);
+
+        // TUI-10: Tiny terminal resize must not throw or corrupt
+        driver.Resize(12, 6);
+        driver.Tick();
+        driver.Resize(120, 36);
+        driver.Tick();
+        Assert.Contains("987.65", driver.Screen.GetText());
+
+        driver.Stop();
+    }
+
+    [Fact]
+    public async Task V2_AllThreeFinalists_ComputeIdenticalCandlesSmaAndRsiOnUpdatesAndNewBar()
+    {
+        var opts = new BenchmarkRunOptions(BenchmarkScenarioKind.TypicalSwing, 50, 20, 100, 0, 5, null, false);
+        await using var sXa = new SimulatedTradingService(50, 20, 100);
+        await using var sHx = new SimulatedTradingService(50, 20, 100);
+        await using var sTk = new SimulatedTradingService(50, 20, 100);
+
+        var xaBackend = new InMemoryTerminalBackend(new TerminalSize(100, 30), new XenoAtom.Terminal.TerminalCapabilities { AnsiEnabled = true, IsOutputRedirected = false, IsInputRedirected = false, ColorLevel = TerminalColorLevel.TrueColor });
+        using var xaTerm = new TerminalInstance(xaBackend);
+        using var xa = new XenoAtomTradingSession(opts, sXa, new BenchmarkSessionTracker(), new TerminalAppOptions(), xaTerm);
+        using var hx = new Hex1bTradingSession(opts, sHx, new BenchmarkSessionTracker());
+        using var tk = new TuiKitTradingSession(opts, sTk, new BenchmarkSessionTracker());
+
+        var last = xa.ActiveCandles[^1];
+        var updatedTick = new CandleTickEvent(DateTimeOffset.UtcNow, "AAPL", last with { Close = last.Close + 4.25m, High = Math.Max(last.High, last.Close + 4.25m) }, false);
+        var newBarTick = new CandleTickEvent(DateTimeOffset.UtcNow.AddHours(1), "AAPL", new OhlcvCandle(last.TimestampUtc.AddHours(1), last.Close + 4.25m, last.Close + 7m, last.Close + 1m, last.Close + 6.10m, 2200m), true);
+
+        bool dummy = false;
+        xa.ApplyControlOnUiThread(updatedTick);
+        hx.ApplyControlOnUiThread(updatedTick);
+        tk.ApplyControlOnUiThread(updatedTick, ref dummy);
+
+        xa.ApplyControlOnUiThread(newBarTick);
+        hx.ApplyControlOnUiThread(newBarTick);
+        tk.ApplyControlOnUiThread(newBarTick, ref dummy);
+
+        Assert.Equal(101, xa.ActiveCandles.Count);
+        Assert.Equal(xa.ActiveCandles.Count, hx.ActiveCandles.Count);
+        Assert.Equal(xa.ActiveCandles.Count, tk.ActiveCandles.Count);
+        Assert.Equal(xa.ActiveCandles[^1].Close, hx.ActiveCandles[^1].Close);
+        Assert.Equal(xa.ActiveCandles[^1].Close, tk.ActiveCandles[^1].Close);
+
+        Assert.Equal(TechnicalIndicators.CalculateSma(xa.ActiveCandles, 20)[^1], xa.ActiveSma20[^1]);
+        Assert.Equal(xa.ActiveSma20[^1], hx.ActiveSma20[^1]);
+        Assert.Equal(xa.ActiveSma20[^1], tk.ActiveSma20[^1]);
+
+        Assert.Equal(TechnicalIndicators.CalculateRsi(xa.ActiveCandles, 14)[^1], xa.ActiveRsi14[^1]);
+        Assert.Equal(xa.ActiveRsi14[^1], hx.ActiveRsi14[^1]);
+        Assert.Equal(xa.ActiveRsi14[^1], tk.ActiveRsi14[^1]);
+    }
+
+    [Fact]
+    public async Task V2_AllThreeFinalists_PreserveSelectionAcrossSortAndIsolateHotkeysInTextInputs()
+    {
+        var opts = new BenchmarkRunOptions(BenchmarkScenarioKind.TypicalSwing, 50, 20, 80, 0, 5, null, false);
+
+        // 1) V2.XenoAtom
+        {
+            await using var svc = new SimulatedTradingService(50, 20, 80);
+            var backend = new InMemoryTerminalBackend(new TerminalSize(120, 36), new XenoAtom.Terminal.TerminalCapabilities { AnsiEnabled = true, IsOutputRedirected = false, IsInputRedirected = false, ColorLevel = TerminalColorLevel.TrueColor });
+            using var term = new TerminalInstance(backend);
+            using var session = new XenoAtomTradingSession(opts, svc, new BenchmarkSessionTracker(), new TerminalAppOptions { ExitGesture = null }, term);
+            bool stopped = false;
+            session.RequestShutdown = () => { stopped = true; session.App.Stop(); };
+            using var driver = new TerminalAppDriver(session.App);
+            driver.Start();
+            driver.Tick();
+
+            session.App.Post(() =>
+            {
+                session.SelectSymbol("MSFT", persist: false);
+                session.CycleSort();
+            });
+            driver.Tick();
+            Assert.Equal("MSFT", session.SelectedSymbol);
+            Assert.Equal("MSFT", session.VisibleQuotes[session.WatchlistGrid.SelectedRow].Symbol);
+
+            // Focus filter via '/' and type 'o', 's', 'q' — must NOT open Order modal, sort, or quit
+            driver.SendKey('/');
+            driver.Tick();
+            driver.SendText("osq");
+            driver.Tick();
+            Assert.False(stopped);
+            Assert.False(session.IsOrderModalOpen);
+            Assert.Equal("osq", session.FilterBox.Text);
+            driver.Stop();
+        }
+
+        // 2) V2.Hex1b
+        {
+            await using var svc = new SimulatedTradingService(50, 20, 80);
+            using var session = new Hex1bTradingSession(opts, svc, new BenchmarkSessionTracker());
+            bool stopped = false;
+            using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+            using var terminal = Hex1bTerminal.CreateBuilder()
+                .WithHeadless()
+                .WithHex1bApp(o => o.Metrics = session.Metrics, app =>
+                {
+                    session.App = app;
+                    session.RequestShutdown = () => { stopped = true; app.RequestStop(); };
+                    return session.BuildApp;
+                })
+                .Build();
+
+            var runTask = terminal.RunAsync(cts.Token);
+            await Task.Delay(250, cts.Token);
+
+            session.SelectSymbol("MSFT", persist: false);
+            session.CycleSort();
+            await Task.Delay(120, cts.Token);
+            Assert.Equal("MSFT", session.SelectedSymbol);
+
+            // Press '/' to focus filter textbox and type "osq"
+            var auto = new global::Hex1b.Automation.Hex1bTerminalAutomator(terminal, TimeSpan.FromSeconds(5));
+            await auto.TypeAsync("/", cts.Token);
+            await Task.Delay(120, cts.Token);
+            await auto.TypeAsync("osq", cts.Token);
+            await Task.Delay(150, cts.Token);
+
+            Assert.False(stopped);
+            Assert.False(session.IsOrderModalOpen);
+            Assert.Equal("osq", session.FilterText);
+
+            cts.Cancel();
+            try { await runTask; } catch (OperationCanceledException) { }
+        }
+
+        // 3) V2.TUIKit
+        {
+            await using var svc = new SimulatedTradingService(50, 20, 80);
+            using var backend = new HeadlessBackend(120, 36, TUIKit.Terminal.TerminalCapabilities.Full, interactive: true);
+            using var app = new TuiApplication(backend);
+            using var session = new TuiKitTradingSession(opts, svc, new BenchmarkSessionTracker());
+            using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+            session.ConfigureApplication(app);
+
+            var runTask = app.RunAsync(cts.Token);
+            await Task.Delay(150, cts.Token);
+
+            app.Post(() =>
+            {
+                session.SelectSymbol("MSFT", persist: false);
+                session.RebuildWatchlist(preserveSelection: true);
+            });
+            await Task.Delay(100, cts.Token);
+            Assert.Equal("MSFT", session.SelectedSymbol);
+            Assert.Equal("MSFT", session.VisibleQuotes[session.WatchlistTable.SelectedIndex].Symbol);
+
+            // Focus filter via '/' and send 'o', 's', 'q'
+            backend.FeedKey(new KeyEvent(KeyCode.Character, '/', KeyModifiers.None));
+            await Task.Delay(80, cts.Token);
+            backend.FeedKey(new KeyEvent(KeyCode.Character, 'o', KeyModifiers.None));
+            backend.FeedKey(new KeyEvent(KeyCode.Character, 's', KeyModifiers.None));
+            backend.FeedKey(new KeyEvent(KeyCode.Character, 'q', KeyModifiers.None));
+            await Task.Delay(120, cts.Token);
+
+            Assert.False(backend.IsStopped);
+            Assert.False(app.Modals.IsActive);
+            Assert.Equal("osq", session.FilterField.Value);
+
+            cts.Cancel();
+            try { await runTask; } catch (OperationCanceledException) { }
+        }
     }
 }

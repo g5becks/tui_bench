@@ -14,7 +14,7 @@ public static class BenchmarkResultWriter
         if (string.IsNullOrWhiteSpace(opts.MetricsOutPath))
             return;
 
-        var (init, fin, peak, firstMs, evCount, frames, renderStats, dur) = tracker.Complete();
+        var d = tracker.CompleteDetailed();
         var result = new BenchmarkRunResult(
             Framework: framework,
             PackageVersion: version,
@@ -23,23 +23,35 @@ public static class BenchmarkResultWriter
             HistoryCount: opts.HistoryCount,
             CandleCount: opts.CandleCount,
             ConfiguredUpdatesPerSecond: opts.UpdatesPerSecond,
-            DurationSeconds: dur,
-            StartupToFirstRenderMs: firstMs,
-            InitialWorkingSetBytes: init.WorkingSetBytes,
-            PeakWorkingSetBytes: peak,
-            FinalWorkingSetBytes: fin.WorkingSetBytes,
-            FinalManagedHeapBytes: fin.ManagedHeapBytes,
-            TotalAllocatedBytes: fin.TotalAllocatedBytes - init.TotalAllocatedBytes,
-            Gen0Delta: fin.Gen0Collections - init.Gen0Collections,
-            Gen1Delta: fin.Gen1Collections - init.Gen1Collections,
-            Gen2Delta: fin.Gen2Collections - init.Gen2Collections,
-            TotalCpuSeconds: Math.Round(fin.CpuTimeSeconds - init.CpuTimeSeconds, 4),
-            AverageCpuPercent: dur > 0 ? Math.Round(((fin.CpuTimeSeconds - init.CpuTimeSeconds) / dur) * 100.0, 2) : 0,
-            EventsReceived: evCount,
-            FramesRendered: frames,
-            RenderDurationMs: renderStats,
-            Notes: notes);
+            DurationSeconds: d.TotalDurationSec,
+            StartupToFirstRenderMs: d.FirstRenderMs,
+            InitialWorkingSetBytes: d.Initial.WorkingSetBytes,
+            PeakWorkingSetBytes: d.PeakWorkingSet,
+            FinalWorkingSetBytes: d.Final.WorkingSetBytes,
+            FinalManagedHeapBytes: d.Final.ManagedHeapBytes,
+            TotalAllocatedBytes: d.Final.TotalAllocatedBytes - d.Initial.TotalAllocatedBytes,
+            Gen0Delta: d.Final.Gen0Collections - d.Initial.Gen0Collections,
+            Gen1Delta: d.Final.Gen1Collections - d.Initial.Gen1Collections,
+            Gen2Delta: d.Final.Gen2Collections - d.Initial.Gen2Collections,
+            TotalCpuSeconds: Math.Round(d.Final.CpuTimeSeconds - d.Initial.CpuTimeSeconds, 4),
+            AverageCpuPercent: d.TotalDurationSec > 0 ? Math.Round(((d.Final.CpuTimeSeconds - d.Initial.CpuTimeSeconds) / d.TotalDurationSec) * 100.0, 2) : 0,
+            EventsReceived: d.EventsReceived,
+            FramesRendered: d.FramesRendered,
+            RenderDurationMs: d.RenderStats,
+            Notes: notes,
+            WarmupSeconds: opts.WarmupSeconds,
+            StartupToFirstMeaningfulScreenMs: d.FirstMeaningfulScreenMs,
+            EventApplyDurationMs: d.EventApplyStats.Count > 0 ? d.EventApplyStats : null,
+            ChartDrawDurationMs: d.ChartDrawStats.Count > 0 ? d.ChartDrawStats : null,
+            InputToScreenDurationMs: d.InputToScreenStats.Count > 0 ? d.InputToScreenStats : null,
+            GeneratedQuoteUpdates: d.GeneratedQuoteUpdates,
+            GeneratedQuoteBatches: d.GeneratedQuoteBatches,
+            ConsumedQuoteUpdates: d.ConsumedQuoteUpdates,
+            ConsumedQuoteBatches: d.ConsumedQuoteBatches,
+            ConsumedControlEvents: d.ConsumedControlEvents,
+            DroppedQuoteBatches: d.DroppedQuoteBatches,
+            DroppedControlEvents: d.DroppedControlEvents);
 
-        ProcessResourceMonitor.WriteReport(opts.MetricsOutPath, result);
+        ProcessResourceMonitor.WriteReport(opts.MetricsOutPath, WorkloadsJsonContext.Default.BenchmarkRunResult, result);
     }
 }

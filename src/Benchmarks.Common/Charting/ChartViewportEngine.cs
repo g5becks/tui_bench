@@ -51,6 +51,29 @@ public static class ChartViewportEngine
         decimal? entryPrice = null,
         decimal? stopLossPrice = null,
         decimal? takeProfitPrice = null)
+        => ComputeViewport(
+            symbol,
+            allCandles,
+            (IReadOnlyList<decimal?>)sma20,
+            (IReadOnlyList<decimal?>)rsi14,
+            startIndex,
+            visibleCount,
+            crosshairOffset,
+            entryPrice,
+            stopLossPrice,
+            takeProfitPrice);
+
+    public static ChartViewportSnapshot ComputeViewport(
+        string symbol,
+        IReadOnlyList<OhlcvCandle> allCandles,
+        IReadOnlyList<decimal?> sma20,
+        IReadOnlyList<decimal?> rsi14,
+        int startIndex,
+        int visibleCount,
+        int? crosshairOffset = null,
+        decimal? entryPrice = null,
+        decimal? stopLossPrice = null,
+        decimal? takeProfitPrice = null)
     {
         if (allCandles.Count == 0 || visibleCount <= 0)
         {
@@ -72,7 +95,7 @@ public static class ChartViewportEngine
             if (c.Low < minP) minP = c.Low;
             if (c.High > maxP) maxP = c.High;
             if (c.Volume > maxV) maxV = c.Volume;
-            if (i < sma20.Length && sma20[i].HasValue)
+            if (i < sma20.Count && sma20[i].HasValue)
             {
                 if (sma20[i]!.Value < minP) minP = sma20[i]!.Value;
                 if (sma20[i]!.Value > maxP) maxP = sma20[i]!.Value;
@@ -107,8 +130,8 @@ public static class ChartViewportEngine
 
             decimal bodyTop = Math.Max(c.Open, c.Close);
             decimal bodyBot = Math.Min(c.Open, c.Close);
-            double? smaNorm = (i < sma20.Length && sma20[i].HasValue) ? NormPrice(sma20[i]!.Value) : null;
-            double? rsiNorm = (i < rsi14.Length && rsi14[i].HasValue) ? Math.Clamp((double)(100m - rsi14[i]!.Value) / 100.0, 0.0, 1.0) : null;
+            double? smaNorm = (i < sma20.Count && sma20[i].HasValue) ? NormPrice(sma20[i]!.Value) : null;
+            double? rsiNorm = (i < rsi14.Count && rsi14[i].HasValue) ? Math.Clamp((double)(100m - rsi14[i]!.Value) / 100.0, 0.0, 1.0) : null;
 
             items.Add(new ChartCandleLayout(
                 CandleIndex: i,
@@ -133,8 +156,8 @@ public static class ChartViewportEngine
             int local = Math.Clamp(crosshairOffset.Value, 0, count - 1);
             chIdx = start + local;
             chCandle = allCandles[chIdx.Value];
-            chSma = chIdx.Value < sma20.Length ? sma20[chIdx.Value] : null;
-            chRsi = chIdx.Value < rsi14.Length ? rsi14[chIdx.Value] : null;
+            chSma = chIdx.Value < sma20.Count ? sma20[chIdx.Value] : null;
+            chRsi = chIdx.Value < rsi14.Count ? rsi14[chIdx.Value] : null;
         }
 
         double? MaybeLine(decimal? price)

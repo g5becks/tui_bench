@@ -47,6 +47,53 @@ public sealed record TradingStateSnapshot(
     ImmutableArray<TradeFill> TradeHistory,
     ImmutableArray<ActivityEntry> Activities);
 
+public sealed record SimulationProducerStats(
+    long GeneratedQuoteBatches,
+    long GeneratedQuoteUpdates,
+    long GeneratedControlEvents,
+    long EmittedNewCandles);
+
+public sealed class DualChannelSubscription
+{
+    private long _quoteBatchesDropped;
+    private long _quoteUpdatesDropped;
+    private long _controlEventsPublished;
+
+    internal DualChannelSubscription(int quoteCapacity)
+    {
+        QuoteChannel = Channel.CreateBounded<MarketTicksBatchEvent>(
+            new BoundedChannelOptions(Math.Max(4, quoteCapacity))
+            {
+                FullMode = BoundedChannelFullMode.DropOldest,
+                SingleReader = true,
+                SingleWriter = false
+            },
+            dropped =>
+            {
+                Interlocked.Increment(ref _quoteBatchesDropped);
+                Interlocked.Add(ref _quoteUpdatesDropped, dropped.UpdatedQuotes.Count);
+            });
+
+        ControlChannel = Channel.CreateUnbounded<SimulationEvent>(
+            new UnboundedChannelOptions
+            {
+                SingleReader = true,
+                SingleWriter = false
+            });
+    }
+
+    internal Channel<MarketTicksBatchEvent> QuoteChannel { get; }
+    internal Channel<SimulationEvent> ControlChannel { get; }
+
+    public ChannelReader<MarketTicksBatchEvent> QuoteReader => QuoteChannel.Reader;
+    public ChannelReader<SimulationEvent> ControlReader => ControlChannel.Reader;
+    public long QuoteBatchesDropped => Interlocked.Read(ref _quoteBatchesDropped);
+    public long QuoteUpdatesDropped => Interlocked.Read(ref _quoteUpdatesDropped);
+    public long ControlEventsPublished => Interlocked.Read(ref _controlEventsPublished);
+
+    internal void IncrementControlPublished() => Interlocked.Increment(ref _controlEventsPublished);
+}
+
 /// <summary>
 /// Independent simulated trading backend that operates outside UI control lifecycles.
 /// Closing or disconnecting a UI client leaves the service running unless disposed.
@@ -57,6 +104,7 @@ public sealed class SimulatedTradingService : IAsyncDisposable
     private readonly Random _rng;
     private readonly ConcurrentDictionary<string, OrderSubmissionResult> _idempotencyCache = new(StringComparer.Ordinal);
     private readonly List<Channel<SimulationEvent>> _subscribers = new();
+    private readonly List<DualChannelSubscription> _dualSubscribers = new();
 
     private AccountSummary _account;
     private InstrumentQuote[] _watchlist;
@@ -68,6 +116,10 @@ public sealed class SimulatedTradingService : IAsyncDisposable
 
     private long _activitySeq;
     private long _tickSeq;
+    private long _generatedQuoteBatches;
+    private long _generatedQuoteUpdates;
+    private long _generatedControlEvents;
+    private long _emittedNewCandles;
     private int _orderSeq = 1007;
     private int _updatesPerSecond;
     private bool _running;
@@ -165,6 +217,32 @@ public sealed class SimulatedTradingService : IAsyncDisposable
             _subscribers.RemoveAll(c => ReferenceEquals(c.Reader, reader));
         }
     }
+
+    public DualChannelSubscription SubscribeDual(int quoteCapacity = 64)
+    {
+        var sub = new DualChannelSubscription(quoteCapacity);
+        lock (_gate)
+        {
+            _dualSubscribers.Add(sub);
+        }
+        return sub;
+    }
+
+    public void Unsubscribe(DualChannelSubscription subscription)
+    {
+        lock (_gate)
+        {
+            _dualSubscribers.Remove(subscription);
+        }
+        subscription.QuoteChannel.Writer.TryComplete();
+        subscription.ControlChannel.Writer.TryComplete();
+    }
+
+    public SimulationProducerStats GetProducerStats() => new(
+        GeneratedQuoteBatches: Interlocked.Read(ref _generatedQuoteBatches),
+        GeneratedQuoteUpdates: Interlocked.Read(ref _generatedQuoteUpdates),
+        GeneratedControlEvents: Interlocked.Read(ref _generatedControlEvents),
+        EmittedNewCandles: Interlocked.Read(ref _emittedNewCandles));
 
     public void StartStreaming(int updatesPerSecond)
     {
@@ -342,17 +420,37 @@ public sealed class SimulatedTradingService : IAsyncDisposable
                 {
                     int lastIdx = candles.Count - 1;
                     var lastC = candles[lastIdx];
-                    var updatedC = lastC with
+                    bool isNewCandle = _tickSeq > 0 && _tickSeq % 100 == 0;
+                    OhlcvCandle updatedC;
+                    if (isNewCandle)
                     {
-                        High = Math.Max(lastC.High, next),
-                        Low = Math.Min(lastC.Low, next),
-                        Close = next,
-                        Volume = lastC.Volume + _rng.Next(50, 900)
-                    };
-                    candles[lastIdx] = updatedC;
-                    if (_tickSeq % 25 == 0)
+                        decimal open = lastC.Close;
+                        updatedC = new OhlcvCandle(
+                            TimestampUtc: lastC.TimestampUtc.AddHours(1),
+                            Open: open,
+                            High: Math.Max(open, next),
+                            Low: Math.Min(open, next),
+                            Close: next,
+                            Volume: _rng.Next(150, 1500),
+                            IsMissing: false);
+                        candles.Add(updatedC);
+                        Interlocked.Increment(ref _emittedNewCandles);
+                        candleEvent = new CandleTickEvent(now, updated.Symbol, updatedC, true);
+                    }
+                    else
                     {
-                        candleEvent = new CandleTickEvent(now, updated.Symbol, updatedC, false);
+                        updatedC = lastC with
+                        {
+                            High = Math.Max(lastC.High, next),
+                            Low = Math.Min(lastC.Low, next),
+                            Close = next,
+                            Volume = lastC.Volume + _rng.Next(50, 900)
+                        };
+                        candles[lastIdx] = updatedC;
+                        if (_tickSeq % 25 == 0)
+                        {
+                            candleEvent = new CandleTickEvent(now, updated.Symbol, updatedC, false);
+                        }
                     }
                 }
             }
@@ -384,24 +482,36 @@ public sealed class SimulatedTradingService : IAsyncDisposable
     {
         try
         {
-            while (!ct.IsCancellationRequested)
+            using var timer = new PeriodicTimer(TimeSpan.FromMilliseconds(10));
+            long lastTs = System.Diagnostics.Stopwatch.GetTimestamp();
+            double pendingUpdates = 0.0;
+
+            while (await timer.WaitForNextTickAsync(ct))
             {
+                long nowTs = System.Diagnostics.Stopwatch.GetTimestamp();
+                double dtSec = (nowTs - lastTs) / (double)System.Diagnostics.Stopwatch.Frequency;
+                lastTs = nowTs;
+
                 int rate;
                 lock (_gate) rate = _updatesPerSecond;
 
                 if (rate <= 0)
                 {
-                    await Task.Delay(50, ct);
+                    pendingUpdates = 0.0;
                     continue;
                 }
 
-                // Batch at 50 Hz max wake frequency so 1,000 updates/s delivers ~20 ticks per 20ms slice cleanly.
-                int ticksPerSecond = rate;
-                int intervalMs = ticksPerSecond <= 50 ? Math.Max(10, 1000 / ticksPerSecond) : 20;
-                int batchSize = Math.Max(1, (int)Math.Round(ticksPerSecond * (intervalMs / 1000.0)));
+                pendingUpdates += dtSec * rate;
+                int batchSize = (int)Math.Floor(pendingUpdates);
+                if (batchSize <= 0)
+                    continue;
+
+                pendingUpdates -= batchSize;
+                // Cap huge catchup bursts cleanly to keep pacing responsive
+                if (batchSize > Math.Max(200, rate / 4))
+                    batchSize = Math.Max(200, rate / 4);
 
                 StepDeterministicTick(batchSize);
-                await Task.Delay(intervalMs, ct);
             }
         }
         catch (OperationCanceledException)
@@ -420,11 +530,40 @@ public sealed class SimulatedTradingService : IAsyncDisposable
 
     private void Publish(SimulationEvent ev)
     {
+        if (ev is MarketTicksBatchEvent quoteBatch)
+        {
+            Interlocked.Increment(ref _generatedQuoteBatches);
+            Interlocked.Add(ref _generatedQuoteUpdates, quoteBatch.UpdatedQuotes.Count);
+        }
+        else
+        {
+            Interlocked.Increment(ref _generatedControlEvents);
+        }
+
         List<Channel<SimulationEvent>> targets;
-        lock (_gate) targets = [.. _subscribers];
+        List<DualChannelSubscription> dualTargets;
+        lock (_gate)
+        {
+            targets = [.. _subscribers];
+            dualTargets = [.. _dualSubscribers];
+        }
+
         foreach (var ch in targets)
         {
             ch.Writer.TryWrite(ev);
+        }
+
+        foreach (var sub in dualTargets)
+        {
+            if (ev is MarketTicksBatchEvent qb)
+            {
+                sub.QuoteChannel.Writer.TryWrite(qb);
+            }
+            else
+            {
+                sub.IncrementControlPublished();
+                sub.ControlChannel.Writer.TryWrite(ev);
+            }
         }
     }
 
@@ -442,6 +581,12 @@ public sealed class SimulatedTradingService : IAsyncDisposable
             foreach (var ch in _subscribers)
                 ch.Writer.TryComplete();
             _subscribers.Clear();
+            foreach (var sub in _dualSubscribers)
+            {
+                sub.QuoteChannel.Writer.TryComplete();
+                sub.ControlChannel.Writer.TryComplete();
+            }
+            _dualSubscribers.Clear();
         }
 
         if (cts is not null)

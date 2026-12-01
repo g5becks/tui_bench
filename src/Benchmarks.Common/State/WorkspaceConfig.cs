@@ -1,7 +1,12 @@
 using System.Text;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 
 namespace Benchmarks.Common.State;
+
+[JsonSourceGenerationOptions(WriteIndented = true)]
+[JsonSerializable(typeof(PhaseCWorkspaceConfig))]
+public sealed partial class WorkspaceJsonContext : JsonSerializerContext;
 
 public sealed record PhaseCWorkspaceConfig(
     string Preset = "Default",
@@ -16,7 +21,7 @@ public sealed record PhaseCWorkspaceConfig(
             return new PhaseCWorkspaceConfig();
         try
         {
-            return JsonSerializer.Deserialize<PhaseCWorkspaceConfig>(File.ReadAllText(path)) ?? new PhaseCWorkspaceConfig();
+            return JsonSerializer.Deserialize(File.ReadAllText(path), WorkspaceJsonContext.Default.PhaseCWorkspaceConfig) ?? new PhaseCWorkspaceConfig();
         }
         catch
         {
@@ -29,7 +34,7 @@ public sealed record PhaseCWorkspaceConfig(
         if (string.IsNullOrWhiteSpace(path)) return;
         string? dir = Path.GetDirectoryName(path);
         if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
-        File.WriteAllText(path, JsonSerializer.Serialize(this, new JsonSerializerOptions { WriteIndented = true }));
+        File.WriteAllText(path, JsonSerializer.Serialize(this, WorkspaceJsonContext.Default.PhaseCWorkspaceConfig));
     }
 }
 

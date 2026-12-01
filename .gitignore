@@ -1,6 +1,9 @@
 .dotnet_home/
 .nuget_pkgs/
 .publish_tmp/
+.publish_v2_tmp/
+**/__pycache__/
+*.pyc
 **/bin/
 **/obj/
 TestResults/

@@ -14,5 +14,8 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\Benchmarks.Common\Benchmarks.Common.csproj" />
     <ProjectReference Include="..\..\src\Benchmarks.Workloads\Benchmarks.Workloads.csproj" />
+    <ProjectReference Include="..\..\candidates\V2.XenoAtom\V2.XenoAtom.csproj" />
+    <ProjectReference Include="..\..\candidates\V2.Hex1b\V2.Hex1b.csproj" />
+    <ProjectReference Include="..\..\candidates\V2.TUIKit\V2.TUIKit.csproj" />
   </ItemGroup>
 </Project>

@@ -1,6 +1,11 @@
+using System.Text.Json.Serialization;
 using Benchmarks.Instrumentation;
 
 namespace Benchmarks.Workloads;
+
+[JsonSourceGenerationOptions(WriteIndented = true)]
+[JsonSerializable(typeof(BenchmarkRunResult))]
+public sealed partial class WorkloadsJsonContext : JsonSerializerContext;
 
 public sealed record BenchmarkRunOptions(
     BenchmarkScenarioKind Scenario,
@@ -14,7 +19,8 @@ public sealed record BenchmarkRunOptions(
     int EditorLines = 100,
     string? WorkspaceConfigPath = null,
     int? IdleFps = null,
-    string InitialTab = "Positions")
+    string InitialTab = "Positions",
+    int WarmupSeconds = 0)
 {
     public static BenchmarkRunOptions Parse(string[] args)
     {
@@ -30,6 +36,7 @@ public sealed record BenchmarkRunOptions(
         string? wsConfig = null;
         int? idleFps = null;
         string initialTab = "Positions";
+        int warmupSeconds = 0;
 
         for (int i = 0; i < args.Length; i++)
         {
@@ -74,6 +81,9 @@ public sealed record BenchmarkRunOptions(
                 case "--initial-tab" when Next() is { } tab:
                     initialTab = tab;
                     break;
+                case "--warmup" when Next() is { } wm && int.TryParse(wm, out int wmNum):
+                    warmupSeconds = Math.Max(0, wmNum);
+                    break;
             }
         }
 
@@ -90,7 +100,8 @@ public sealed record BenchmarkRunOptions(
             EditorLines: editorLines,
             WorkspaceConfigPath: wsConfig,
             IdleFps: idleFps,
-            InitialTab: initialTab);
+            InitialTab: initialTab,
+            WarmupSeconds: warmupSeconds);
     }
 }
 
@@ -117,4 +128,16 @@ public sealed record BenchmarkRunResult(
     long EventsReceived,
     long FramesRendered,
     LatencySummary RenderDurationMs,
-    string? Notes = null);
+    string? Notes = null,
+    int WarmupSeconds = 0,
+    double? StartupToFirstMeaningfulScreenMs = null,
+    LatencySummary? EventApplyDurationMs = null,
+    LatencySummary? ChartDrawDurationMs = null,
+    LatencySummary? InputToScreenDurationMs = null,
+    long? GeneratedQuoteUpdates = null,
+    long? GeneratedQuoteBatches = null,
+    long? ConsumedQuoteUpdates = null,
+    long? ConsumedQuoteBatches = null,
+    long? ConsumedControlEvents = null,
+    long? DroppedQuoteBatches = null,
+    long? DroppedControlEvents = null);

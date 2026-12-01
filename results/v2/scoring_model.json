@@ -1,0 +1,120 @@
+{
+  "profiles": {
+    "Baseline": {
+      "label": "Swing Trading Workstation (Baseline)",
+      "weights": {
+        "rendering_efficiency": 15,
+        "layout_responsiveness": 12,
+        "controls_tables": 12,
+        "charting_canvas": 12,
+        "code_editor_fsharp": 12,
+        "state_concurrency": 12,
+        "input_commands": 8,
+        "headless_testing": 5,
+        "packaging_aot": 5,
+        "ssh_cross_platform": 4,
+        "ecosystem_maturity": 3
+      }
+    },
+    "SSH_First": {
+      "label": "Remote SSH & Low-Bandwidth First",
+      "weights": {
+        "rendering_efficiency": 20,
+        "layout_responsiveness": 10,
+        "controls_tables": 10,
+        "charting_canvas": 10,
+        "code_editor_fsharp": 8,
+        "state_concurrency": 12,
+        "input_commands": 10,
+        "headless_testing": 4,
+        "packaging_aot": 4,
+        "ssh_cross_platform": 9,
+        "ecosystem_maturity": 3
+      }
+    },
+    "FSharp_AOT_First": {
+      "label": "F# Scripting & NativeAOT Single-Binary First",
+      "weights": {
+        "rendering_efficiency": 12,
+        "layout_responsiveness": 10,
+        "controls_tables": 12,
+        "charting_canvas": 12,
+        "code_editor_fsharp": 22,
+        "state_concurrency": 10,
+        "input_commands": 6,
+        "headless_testing": 4,
+        "packaging_aot": 8,
+        "ssh_cross_platform": 2,
+        "ecosystem_maturity": 2
+      }
+    }
+  },
+  "criteria": [
+    {
+      "id": "rendering_efficiency",
+      "name": "Rendering Performance, Soak & Memory Efficiency",
+      "scores": { "V2.XenoAtom": 9.4, "V2.Hex1b": 7.4, "V2.TUIKit": 7.6 },
+      "rationale": "V2.XenoAtom led 180s soak allocation rate (0.48 MiB/s vs 12.36 MiB/s Hex1b, 15.44 MiB/s TUIKit), CPU (3.74% vs 9.15%/9.40%), and PTY InputToScreen P50 (3.42ms vs 9.65ms/10.27ms). V2.TUIKit edged S5 1000/s CPU (15.46% vs 16.11%) and fastest first screen (41-61ms) but allocated 68+ MiB even idle."
+    },
+    {
+      "id": "layout_responsiveness",
+      "name": "Layout Flexibility & Adaptive Resize",
+      "scores": { "V2.XenoAtom": 9.0, "V2.Hex1b": 8.6, "V2.TUIKit": 8.2 },
+      "rationale": "All 3 handled 80x24..180x55..24x12 resizes without crashes. XenoAtom HSplitter/VSplitter + DockLayout + custom TradingStudioDark theme achieved balanced splits and styled dark/cyan parity."
+    },
+    {
+      "id": "controls_tables",
+      "name": "Control Richness, Data Grids & Styling",
+      "scores": { "V2.XenoAtom": 9.0, "V2.Hex1b": 8.4, "V2.TUIKit": 8.6 },
+      "rationale": "XenoAtom provides DataGridControl with O(1) cell-level Bindable notification (Document.Version unchanged) + Sort/Filter/Search + right-aligned columns. TUIKit has crisp DataTable defaults & borders. Hex1b TableWidget works cleanly via O(1) IndexedTableDataSource."
+    },
+    {
+      "id": "charting_canvas",
+      "name": "Financial Canvas & Multi-Panel Charting",
+      "scores": { "V2.XenoAtom": 9.0, "V2.Hex1b": 8.2, "V2.TUIKit": 8.6 },
+      "rationale": "All 3 render identical OHLCV/SMA20/RSI14 values from CandleSeriesManager via native Canvas/Surface. XenoAtom Canvas supports fine pixels and interactive redraws; Hex1b Surface rendered reliably; TUIKit ISurface rendered fast (0.09ms chart P50)."
+    },
+    {
+      "id": "code_editor_fsharp",
+      "name": "F# Script Editor & Syntax Highlighting",
+      "scores": { "V2.XenoAtom": 9.4, "V2.Hex1b": 7.6, "V2.TUIKit": 7.2 },
+      "rationale": "XenoAtom pairs CodeEditor with first-class TextMateSharp grammar highlighting (source.fsharp), verified working at runtime inside NativeAOT (0.0875s first byte). Hex1b EditorState and TUIKit TextEditor edit multi-hundred-line buffers smoothly but lack built-in TextMate tokenization."
+    },
+    {
+      "id": "state_concurrency",
+      "name": "State Management, Threading & Lossless Channels",
+      "scores": { "V2.XenoAtom": 9.0, "V2.Hex1b": 8.4, "V2.TUIKit": 7.8 },
+      "rationale": "All 3 cleanly consume SimulatedTradingService SubscribeDual with 0 dropped control events and >99.9% quote delivery. XenoAtom BindingManager + State<T> avoids per-tick tree reallocation; Hex1b immutable rebuild + OnUiThread drain simplifies data flow at higher GC cost; TUIKit relies on imperative Bind/RequestRender."
+    },
+    {
+      "id": "input_commands",
+      "name": "Keybindings, Focus Isolation & Command Palette",
+      "scores": { "V2.XenoAtom": 8.8, "V2.Hex1b": 8.4, "V2.TUIKit": 8.4 },
+      "rationale": "All 3 passed headless hotkey isolation tests ('osq' inside Filter box without triggering order/sort/quit). XenoAtom CommandBar + CommandPalette + CanExecute integrates declaratively; TUIKit CommandRegistry + StatusBar is built in; Hex1b required splitting non-Global bindings from Ctrl+P/Esc Global bindings."
+    },
+    {
+      "id": "headless_testing",
+      "name": "Headless Deterministic Testability",
+      "scores": { "V2.XenoAtom": 9.2, "V2.Hex1b": 8.8, "V2.TUIKit": 8.2 },
+      "rationale": "XenoAtom TerminalAppDriver + InMemoryTerminalBackend runs synchronous Tick() deterministic tests in <10ms. Hex1b Headless + Hex1bTerminalAutomator works cleanly asynchronously. TUIKit HeadlessBackend required full RunAsync() loop to pump KeyEvent input."
+    },
+    {
+      "id": "packaging_aot",
+      "name": "Packaging, NativeAOT, Trimming & Cross-Platform",
+      "scores": { "V2.XenoAtom": 9.0, "V2.Hex1b": 7.8, "V2.TUIKit": 9.0 },
+      "rationale": "All 3 achieved 0 IL2026/IL3050 warnings and verified osx-arm64 NativeAOT execution cleanly (XenoAtom 14.24 MiB, Hex1b 7.28 MiB, TUIKit 11.61 MiB). XenoAtom and TUIKit published win-x64 cleanly; Hex1b 0.176.0 failed singlefile_win_x64 due to upstream duplicate OpenConsole.exe conflict (NETSDK1152) and exited -6 on closed stdin pipe."
+    },
+    {
+      "id": "ssh_cross_platform",
+      "name": "SSH Wire Efficiency & Signal Restoration",
+      "scores": { "V2.XenoAtom": 8.2, "V2.Hex1b": 8.0, "V2.TUIKit": 8.6 },
+      "rationale": "XenoAtom and TUIKit restored terminal cleanly across all 4 modes (q, SIGINT, SIGTERM, stdin EOF). Hex1b exited cleanly on q/SIGINT/SIGTERM and sent fewer wire bytes during 180s soak (277.7 KiB vs 314.9 KiB TUIKit vs 334.4 KiB XenoAtom), though Hex1b crashed on closed stdin pipe (rc=-6) and has OpenConsole win-x64 conflict."
+    },
+    {
+      "id": "ecosystem_maturity",
+      "name": "Upstream Architecture, Dependencies & Risk Margin",
+      "scores": { "V2.XenoAtom": 8.4, "V2.Hex1b": 8.2, "V2.TUIKit": 7.4 },
+      "rationale": "All 3 are MIT-licensed pure .NET stacks. XenoAtom has coherent BindingManager + DataGridView + TextMateSharp ecosystem. Hex1b has built-in Meter telemetry and Playwright-style automator. TUIKit relies on continuous IdleFps ticks (high idle GC) and smaller contributor ecosystem."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "framework": "V2.XenoAtom",
+    "count": 12,
+    "min_ms": 1.08,
+    "p50_ms": 3.42,
+    "p95_ms": 24.25,
+    "max_ms": 24.25,
+    "mean_ms": 6.29
+  },
+  {
+    "framework": "V2.Hex1b",
+    "count": 12,
+    "min_ms": 7.25,
+    "p50_ms": 9.65,
+    "p95_ms": 34.48,
+    "max_ms": 34.48,
+    "mean_ms": 12.58
+  },
+  {
+    "framework": "V2.TUIKit",
+    "count": 12,
+    "min_ms": 4.0,
+    "p50_ms": 10.27,
+    "p95_ms": 20.79,
+    "max_ms": 20.79,
+    "mean_ms": 11.14
+  }
+]
